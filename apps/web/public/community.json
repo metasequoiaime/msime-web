@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T22:45:47.171Z",
-  "totalStars": 6147,
+  "generatedAt": "2026-11-29T03:43:06.582Z",
+  "totalStars": 6158,
   "repoCount": 9,
   "starHistory": [
     {
@@ -145,15 +145,15 @@
     },
     {
       "month": "2026-09",
-      "stars": 1703
+      "stars": 1704
     },
     {
       "month": "2026-10",
-      "stars": 5272
+      "stars": 5277
     },
     {
       "month": "2026-11",
-      "stars": 6147
+      "stars": 6158
     }
   ],
   "starSeries": [
@@ -302,15 +302,15 @@
         },
         {
           "date": "2026-09-30",
-          "stars": 1534
+          "stars": 1535
         },
         {
           "date": "2026-10-31",
-          "stars": 3229
+          "stars": 3233
         },
         {
-          "date": "2026-11-28",
-          "stars": 3630
+          "date": "2026-11-29",
+          "stars": 3639
         }
       ]
     },
@@ -330,8 +330,8 @@
           "stars": 1064
         },
         {
-          "date": "2026-11-28",
-          "stars": 1502
+          "date": "2026-11-29",
+          "stars": 1503
         }
       ]
     },
@@ -384,11 +384,11 @@
         },
         {
           "date": "2026-10-31",
-          "stars": 890
+          "stars": 891
         },
         {
-          "date": "2026-11-28",
-          "stars": 920
+          "date": "2026-11-29",
+          "stars": 921
         }
       ]
     },
@@ -448,7 +448,7 @@
           "stars": 65
         },
         {
-          "date": "2026-11-28",
+          "date": "2026-11-29",
           "stars": 65
         }
       ]
@@ -605,7 +605,7 @@
           "stars": 11
         },
         {
-          "date": "2026-11-28",
+          "date": "2026-11-29",
           "stars": 13
         }
       ]
@@ -622,7 +622,7 @@
           "stars": 4
         },
         {
-          "date": "2026-11-28",
+          "date": "2026-11-29",
           "stars": 6
         }
       ]
@@ -663,7 +663,7 @@
           "stars": 5
         },
         {
-          "date": "2026-11-28",
+          "date": "2026-11-29",
           "stars": 6
         }
       ]
@@ -764,7 +764,7 @@
           "stars": 3
         },
         {
-          "date": "2026-11-28",
+          "date": "2026-11-29",
           "stars": 3
         }
       ]
@@ -777,19 +777,19 @@
           "stars": 1
         },
         {
-          "date": "2026-11-28",
+          "date": "2026-11-29",
           "stars": 2
         }
       ]
     }
   ],
-  "starDelta30d": 942,
+  "starDelta30d": 920,
   "contributors": [
     {
       "login": "houko",
       "avatarUrl": "https://avatars.githubusercontent.com/u/12625278?v=4",
       "url": "https://github.com/houko",
-      "contributions": 27000,
+      "contributions": 27012,
       "repos": 8
     },
     {
