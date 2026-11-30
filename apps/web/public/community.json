@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T02:56:38.387Z",
-  "totalStars": 6172,
+  "generatedAt": "2026-11-30T13:29:09.349Z",
+  "totalStars": 6180,
   "repoCount": 9,
   "starHistory": [
     {
@@ -149,11 +149,11 @@
     },
     {
       "month": "2026-10",
-      "stars": 5277
+      "stars": 5276
     },
     {
       "month": "2026-11",
-      "stars": 6172
+      "stars": 6180
     }
   ],
   "starSeries": [
@@ -310,7 +310,7 @@
         },
         {
           "date": "2026-11-30",
-          "stars": 3642
+          "stars": 3646
         }
       ]
     },
@@ -331,7 +331,7 @@
         },
         {
           "date": "2026-11-30",
-          "stars": 1513
+          "stars": 1518
         }
       ]
     },
@@ -384,11 +384,11 @@
         },
         {
           "date": "2026-10-31",
-          "stars": 891
+          "stars": 890
         },
         {
           "date": "2026-11-30",
-          "stars": 922
+          "stars": 921
         }
       ]
     },
@@ -783,13 +783,13 @@
       ]
     }
   ],
-  "starDelta30d": 895,
+  "starDelta30d": 904,
   "contributors": [
     {
       "login": "houko",
       "avatarUrl": "https://avatars.githubusercontent.com/u/12625278?v=4",
       "url": "https://github.com/houko",
-      "contributions": 27037,
+      "contributions": 27056,
       "repos": 8
     },
     {
