@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T16:07:43.454Z",
+  "generatedAt": "2026-11-30T16:10:59.842Z",
   "platforms": {
     "windows": {
       "repository": "metasequoiaime/MSIME-Windows",
@@ -603,13 +603,13 @@
     ]
   },
   "downloadStats": {
-    "total": 101438,
+    "total": 101439,
     "platforms": {
       "windows": 53994,
       "windowsRust": 4539,
       "windows7": 827,
       "macos": 8117,
-      "linux": 20933,
+      "linux": 20934,
       "android": 11729,
       "harmony": 1299
     }
@@ -14257,7 +14257,7 @@
       "repository": "metasequoiaime/msime",
       "id": 811678333,
       "name": "msime-linux-tibetan-0.18.0-linux-x86_64.tar.gz",
-      "download_count": 3
+      "download_count": 4
     },
     {
       "repository": "metasequoiaime/msime",
@@ -15389,19 +15389,19 @@
     }
   ],
   "mirrorDownloadStats": {
-    "total": 37481,
+    "total": 37482,
     "platforms": {
       "android": 6093,
       "harmony": 107,
       "linux": 2690,
       "macos": 1277,
-      "windows": 23619,
+      "windows": 23620,
       "windowsRust": 3695
     },
-    "generatedAt": "2026-11-30T16:07:42.540868Z"
+    "generatedAt": "2026-11-30T16:10:58.881036Z"
   },
   "pgyerDownloadStats": {
-    "generatedAt": "2026-11-30T16:07:42.071Z",
+    "generatedAt": "2026-11-30T16:10:58.664Z",
     "total": 8154,
     "builds": [
       {
@@ -15483,7 +15483,7 @@
     ]
   },
   "npmDownloadStats": {
-    "generatedAt": "2026-11-30T16:07:42.870Z",
+    "generatedAt": "2026-11-30T16:10:59.136Z",
     "downloads": 5121,
     "periodStart": "2025-11-30",
     "periodEnd": "2026-11-30"
