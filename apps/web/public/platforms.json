@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T13:37:23.425Z",
+  "generatedAt": "2026-11-30T13:58:35.870Z",
   "platforms": {
     "windows": {
       "repository": "metasequoiaime/MSIME-Windows",
@@ -130,353 +130,353 @@
     },
     "linux": {
       "repository": "metasequoiaime/msime",
-      "version": "0.18.0",
-      "releaseUrl": "https://github.com/metasequoiaime/msime/releases/tag/linux-v0.18.0",
-      "publishedAt": "2026-11-30T07:48:00Z",
+      "version": "0.18.1",
+      "releaseUrl": "https://github.com/metasequoiaime/msime/releases/tag/linux-v0.18.1",
+      "publishedAt": "2026-11-30T13:37:29Z",
       "prerelease": false,
       "signed": null,
       "downloads": [
         {
           "label": "Debian 12+ / Ubuntu 22.04+ · deb",
           "arch": "x86_64",
-          "name": "msime-linux_0.18.0_amd64.deb",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.0/msime-linux_0.18.0_amd64.deb",
-          "size": 71614580,
-          "sha256": "ebc8621e086f3f4dcdbaaefaf6f3e4dc8e14f91d5ed0b904d4f71e0f1b1c01b9",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.0/msime-linux_0.18.0_amd64.deb"
+          "name": "msime-linux_0.18.1_amd64.deb",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.1/msime-linux_0.18.1_amd64.deb",
+          "size": 71625732,
+          "sha256": "f3a7bb9963e38888451c48e5f6d292e56dd0d8ca980a6a1fd80d1e5665ad20fd",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.1/msime-linux_0.18.1_amd64.deb"
         },
         {
           "label": "Debian 12+ / Ubuntu 22.04+ · deb",
           "arch": "aarch64",
-          "name": "msime-linux_0.18.0_arm64.deb",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.0/msime-linux_0.18.0_arm64.deb",
-          "size": 69346936,
-          "sha256": "3f8790a298038f9997e806db74a20749c506842c707dc9a2b5d3bca41f38412f",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.0/msime-linux_0.18.0_arm64.deb"
+          "name": "msime-linux_0.18.1_arm64.deb",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.1/msime-linux_0.18.1_arm64.deb",
+          "size": 69329572,
+          "sha256": "2be01eff94d883d69a124b3c910b50b61e56f88b584742e04dde55219817dcc1",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.1/msime-linux_0.18.1_arm64.deb"
         },
         {
           "label": "Fedora 45 · rpm",
           "arch": "x86_64",
-          "name": "msime-linux-0.18.0-1.x86_64.rpm",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.0/msime-linux-0.18.0-1.x86_64.rpm",
-          "size": 71102349,
-          "sha256": "1dd21c357f46f2869af72d8ed725d80dce797b03b2c2dd9dfbbd4e4707feb70c",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.0/msime-linux-0.18.0-1.x86_64.rpm"
+          "name": "msime-linux-0.18.1-1.x86_64.rpm",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.1/msime-linux-0.18.1-1.x86_64.rpm",
+          "size": 71109569,
+          "sha256": "e1224892df629ede8b8de4ae225650b861d54691b4de6388fa5e02ce73cd5a09",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.1/msime-linux-0.18.1-1.x86_64.rpm"
         },
         {
           "label": "Fedora 45 · rpm",
           "arch": "aarch64",
-          "name": "msime-linux-0.18.0-1.aarch64.rpm",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.0/msime-linux-0.18.0-1.aarch64.rpm",
-          "size": 66844217,
-          "sha256": "c8b19a867101aa13d58ad03804e383eb4fa3f1627882fd722f826535cc607ff5",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.0/msime-linux-0.18.0-1.aarch64.rpm"
+          "name": "msime-linux-0.18.1-1.aarch64.rpm",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.1/msime-linux-0.18.1-1.aarch64.rpm",
+          "size": 66845873,
+          "sha256": "9b5d1c44fb82f91f7d19bd64df2efdc4ba446368d8f8ad84f97e680bd7ee95d2",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.1/msime-linux-0.18.1-1.aarch64.rpm"
         },
         {
           "label": "Debian 12+ / Ubuntu 22.04+ · 不经 apt 解压 · tar.gz",
           "arch": "x86_64",
-          "name": "msime-linux-0.18.0-linux-x86_64.tar.gz",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.0/msime-linux-0.18.0-linux-x86_64.tar.gz",
-          "size": 113391711,
-          "sha256": "6d990964cdd6329299fa6ee92f216c725fe4cbcfc3f49356e5ba76a6d60cf9ab",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.0/msime-linux-0.18.0-linux-x86_64.tar.gz"
+          "name": "msime-linux-0.18.1-linux-x86_64.tar.gz",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.1/msime-linux-0.18.1-linux-x86_64.tar.gz",
+          "size": 113377802,
+          "sha256": "8da9aac156187a8b9bd902c6547f3aa051ccfd2d3e597584d1faf754a85688ce",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.1/msime-linux-0.18.1-linux-x86_64.tar.gz"
         },
         {
           "label": "Debian 12+ / Ubuntu 22.04+ · 不经 apt 解压 · tar.gz",
           "arch": "aarch64",
-          "name": "msime-linux-0.18.0-linux-aarch64.tar.gz",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.0/msime-linux-0.18.0-linux-aarch64.tar.gz",
-          "size": 111915293,
-          "sha256": "8fbedfd161b65889138e5928fd63efd2b38b324c5a9267d2ed38911677806cbf",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.0/msime-linux-0.18.0-linux-aarch64.tar.gz"
+          "name": "msime-linux-0.18.1-linux-aarch64.tar.gz",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.1/msime-linux-0.18.1-linux-aarch64.tar.gz",
+          "size": 111922922,
+          "sha256": "e23486fb6f268319b807193b45568eb6d463ba718e6cb102d6eace781c23da5c",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.1/msime-linux-0.18.1-linux-aarch64.tar.gz"
         },
         {
           "label": "glibc 2.28–2.34（Debian 10/11、Ubuntu 20.04、UOS 20）· 仅 IBus · deb",
           "arch": "x86_64",
-          "name": "msime-linux-legacy_0.18.0_amd64.deb",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.0/msime-linux-legacy_0.18.0_amd64.deb",
-          "size": 42298558,
-          "sha256": "5c24dabc090735c198bfac9e80f9e8a8a748bbc39a521d51235f061bd6820672",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.0/msime-linux-legacy_0.18.0_amd64.deb"
+          "name": "msime-linux-legacy_0.18.1_amd64.deb",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.1/msime-linux-legacy_0.18.1_amd64.deb",
+          "size": 42298996,
+          "sha256": "1236e98b14df5fa1abdbad65b939be30d1e2e2767d32a30e140cf91757d8c996",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.1/msime-linux-legacy_0.18.1_amd64.deb"
         },
         {
           "label": "glibc 2.28–2.34（Debian 10/11、Ubuntu 20.04、UOS 20）· 仅 IBus · deb",
           "arch": "aarch64",
-          "name": "msime-linux-legacy_0.18.0_arm64.deb",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.0/msime-linux-legacy_0.18.0_arm64.deb",
-          "size": 40862130,
-          "sha256": "cabda175ae7c1ec8868159b36015df5a32d7458306dbef22eb26804c6d829882",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.0/msime-linux-legacy_0.18.0_arm64.deb"
+          "name": "msime-linux-legacy_0.18.1_arm64.deb",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.1/msime-linux-legacy_0.18.1_arm64.deb",
+          "size": 40862354,
+          "sha256": "d23622dd99419d75a21918778ff69b92db4ca71fe6d9c0fde61f21ecc0aef189",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.1/msime-linux-legacy_0.18.1_arm64.deb"
         },
         {
           "label": "水杉拼音 · Debian 12+ / Ubuntu 22.04+ · deb",
           "arch": "x86_64",
-          "name": "msime-linux-pinyin_0.18.0_amd64.deb",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.0/msime-linux-pinyin_0.18.0_amd64.deb",
-          "size": 65252408,
-          "sha256": "0ff3cf1c6c1e54ade33d46ca8b02ec783e274695f0b1f7d421e7fff73f710ba5",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.0/msime-linux-pinyin_0.18.0_amd64.deb"
+          "name": "msime-linux-pinyin_0.18.1_amd64.deb",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.1/msime-linux-pinyin_0.18.1_amd64.deb",
+          "size": 65258312,
+          "sha256": "d54da277ae114d7d1b6484ce16dfbe4b8596da2094174ad51f8dd838d90de6a6",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.1/msime-linux-pinyin_0.18.1_amd64.deb"
         },
         {
           "label": "水杉拼音 · Debian 12+ / Ubuntu 22.04+ · deb",
           "arch": "aarch64",
-          "name": "msime-linux-pinyin_0.18.0_arm64.deb",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.0/msime-linux-pinyin_0.18.0_arm64.deb",
-          "size": 63653252,
-          "sha256": "66ede9d278ded5af615f76280ad9249ef2974f75eeffb824704ee8af7718c1d3",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.0/msime-linux-pinyin_0.18.0_arm64.deb"
+          "name": "msime-linux-pinyin_0.18.1_arm64.deb",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.1/msime-linux-pinyin_0.18.1_arm64.deb",
+          "size": 63652360,
+          "sha256": "a50f7e4db4760a29395d5a95d9a5578525babc5606305c0c27a69b62cd2f9919",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.1/msime-linux-pinyin_0.18.1_arm64.deb"
         },
         {
           "label": "水杉拼音 · Fedora 45 · rpm",
           "arch": "x86_64",
-          "name": "msime-linux-pinyin-0.18.0-1.x86_64.rpm",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.0/msime-linux-pinyin-0.18.0-1.x86_64.rpm",
-          "size": 65722717,
-          "sha256": "4d4fe16a76b92ae779a8d4038fd9ec2638f975f640a01057ce630caf62f0f275",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.0/msime-linux-pinyin-0.18.0-1.x86_64.rpm"
+          "name": "msime-linux-pinyin-0.18.1-1.x86_64.rpm",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.1/msime-linux-pinyin-0.18.1-1.x86_64.rpm",
+          "size": 65664425,
+          "sha256": "d5dde6a284806ded9b13c6784424a880ef471f59421830218ec80d6f2be36dbb",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.1/msime-linux-pinyin-0.18.1-1.x86_64.rpm"
         },
         {
           "label": "水杉拼音 · Fedora 45 · rpm",
           "arch": "aarch64",
-          "name": "msime-linux-pinyin-0.18.0-1.aarch64.rpm",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.0/msime-linux-pinyin-0.18.0-1.aarch64.rpm",
-          "size": 61412773,
-          "sha256": "59b51992e287292c19786d10659a90e158614ea04d87f4238883aeef492a7e57",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.0/msime-linux-pinyin-0.18.0-1.aarch64.rpm"
+          "name": "msime-linux-pinyin-0.18.1-1.aarch64.rpm",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.1/msime-linux-pinyin-0.18.1-1.aarch64.rpm",
+          "size": 61428797,
+          "sha256": "9d0d8ef668fa04eef29600b27bb533f73b9d603b6e890ad3e588042ee555ded4",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.1/msime-linux-pinyin-0.18.1-1.aarch64.rpm"
         },
         {
           "label": "水杉拼音 · Debian 12+ / Ubuntu 22.04+ · 不经 apt 解压 · tar.gz",
           "arch": "x86_64",
-          "name": "msime-linux-pinyin-0.18.0-linux-x86_64.tar.gz",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.0/msime-linux-pinyin-0.18.0-linux-x86_64.tar.gz",
-          "size": 103653738,
-          "sha256": "d35f62c58c09e604a228119e01e879421d89b977c0b665d44b2fac55b609f3ae",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.0/msime-linux-pinyin-0.18.0-linux-x86_64.tar.gz"
+          "name": "msime-linux-pinyin-0.18.1-linux-x86_64.tar.gz",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.1/msime-linux-pinyin-0.18.1-linux-x86_64.tar.gz",
+          "size": 103639691,
+          "sha256": "f7f4cbbb74c223135af52726a84cce136587579cd29047d825c481f20237cd3d",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.1/msime-linux-pinyin-0.18.1-linux-x86_64.tar.gz"
         },
         {
           "label": "水杉拼音 · Debian 12+ / Ubuntu 22.04+ · 不经 apt 解压 · tar.gz",
           "arch": "aarch64",
-          "name": "msime-linux-pinyin-0.18.0-linux-aarch64.tar.gz",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.0/msime-linux-pinyin-0.18.0-linux-aarch64.tar.gz",
-          "size": 102193866,
-          "sha256": "07a84d41cea63fc7e15ab979d42dbeb1003fdee4d9ee63c6e235c979c8bbf127",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.0/msime-linux-pinyin-0.18.0-linux-aarch64.tar.gz"
+          "name": "msime-linux-pinyin-0.18.1-linux-aarch64.tar.gz",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.1/msime-linux-pinyin-0.18.1-linux-aarch64.tar.gz",
+          "size": 102202895,
+          "sha256": "d544107bcd9137b2cda407a04c07063674102027885ff3652f74388b81fda7bd",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.1/msime-linux-pinyin-0.18.1-linux-aarch64.tar.gz"
         },
         {
           "label": "水杉五笔 · Debian 12+ / Ubuntu 22.04+ · deb",
           "arch": "x86_64",
-          "name": "msime-linux-wubi_0.18.0_amd64.deb",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.0/msime-linux-wubi_0.18.0_amd64.deb",
-          "size": 40523084,
-          "sha256": "f52eeef60d7f2c1b2bc01c95ec908b51904107336cce3f2eaa988ff7f8afc35a",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.0/msime-linux-wubi_0.18.0_amd64.deb"
+          "name": "msime-linux-wubi_0.18.1_amd64.deb",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.1/msime-linux-wubi_0.18.1_amd64.deb",
+          "size": 40526008,
+          "sha256": "f628072048aa3fbe626adcaf896f5a8fa4b0437099ee3dc8081889e31032551d",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.1/msime-linux-wubi_0.18.1_amd64.deb"
         },
         {
           "label": "水杉五笔 · Debian 12+ / Ubuntu 22.04+ · deb",
           "arch": "aarch64",
-          "name": "msime-linux-wubi_0.18.0_arm64.deb",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.0/msime-linux-wubi_0.18.0_arm64.deb",
-          "size": 39049648,
-          "sha256": "96a3b7973496424ae9c45eb8d78bc66fa069d8a83e12b692c3ad972d31be7c31",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.0/msime-linux-wubi_0.18.0_arm64.deb"
+          "name": "msime-linux-wubi_0.18.1_arm64.deb",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.1/msime-linux-wubi_0.18.1_arm64.deb",
+          "size": 39038980,
+          "sha256": "d8b910b68fcaf155f5c86718a1c7e2add86fd8459548dca4b15e38b5fdfd9677",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.1/msime-linux-wubi_0.18.1_arm64.deb"
         },
         {
           "label": "水杉五笔 · Fedora 45 · rpm",
           "arch": "x86_64",
-          "name": "msime-linux-wubi-0.18.0-1.x86_64.rpm",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.0/msime-linux-wubi-0.18.0-1.x86_64.rpm",
-          "size": 40959009,
-          "sha256": "657497dc8fd8c6a181f9b598aafc3a66d812fb86fed6cdeb192e6e903049f3ff",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.0/msime-linux-wubi-0.18.0-1.x86_64.rpm"
+          "name": "msime-linux-wubi-0.18.1-1.x86_64.rpm",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.1/msime-linux-wubi-0.18.1-1.x86_64.rpm",
+          "size": 40951137,
+          "sha256": "f215ed78cebd49cd1bb51b9859bd2f8eab59c0bc376f141f6781cce45ef02f8f",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.1/msime-linux-wubi-0.18.1-1.x86_64.rpm"
         },
         {
           "label": "水杉五笔 · Fedora 45 · rpm",
           "arch": "aarch64",
-          "name": "msime-linux-wubi-0.18.0-1.aarch64.rpm",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.0/msime-linux-wubi-0.18.0-1.aarch64.rpm",
-          "size": 36698285,
-          "sha256": "812d3d9bc32474a52a272c72526e4f00011d2882e0e750eea653365f7e3a67dd",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.0/msime-linux-wubi-0.18.0-1.aarch64.rpm"
+          "name": "msime-linux-wubi-0.18.1-1.aarch64.rpm",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.1/msime-linux-wubi-0.18.1-1.aarch64.rpm",
+          "size": 36693753,
+          "sha256": "12a0a0ce9f8d695e21ceb1ce44f80dcbeb41d1749816a21faae12389def051b1",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.1/msime-linux-wubi-0.18.1-1.aarch64.rpm"
         },
         {
           "label": "水杉五笔 · Debian 12+ / Ubuntu 22.04+ · 不经 apt 解压 · tar.gz",
           "arch": "x86_64",
-          "name": "msime-linux-wubi-0.18.0-linux-x86_64.tar.gz",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.0/msime-linux-wubi-0.18.0-linux-x86_64.tar.gz",
-          "size": 76961372,
-          "sha256": "5c20d9e1954b58e46cad26deef81a239d76e75e8f0a5336bce5dd5db83cf1860",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.0/msime-linux-wubi-0.18.0-linux-x86_64.tar.gz"
+          "name": "msime-linux-wubi-0.18.1-linux-x86_64.tar.gz",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.1/msime-linux-wubi-0.18.1-linux-x86_64.tar.gz",
+          "size": 76958330,
+          "sha256": "dcb0db9e6eb0c881cd07eee39852fb5192b6d647ead4c1c9528fce5ae38dc6de",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.1/msime-linux-wubi-0.18.1-linux-x86_64.tar.gz"
         },
         {
           "label": "水杉五笔 · Debian 12+ / Ubuntu 22.04+ · 不经 apt 解压 · tar.gz",
           "arch": "aarch64",
-          "name": "msime-linux-wubi-0.18.0-linux-aarch64.tar.gz",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.0/msime-linux-wubi-0.18.0-linux-aarch64.tar.gz",
-          "size": 75500198,
-          "sha256": "46d7affbe31a155db43482a74376d697ad8c883cffa3b0df7361f430831b20e3",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.0/msime-linux-wubi-0.18.0-linux-aarch64.tar.gz"
+          "name": "msime-linux-wubi-0.18.1-linux-aarch64.tar.gz",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.1/msime-linux-wubi-0.18.1-linux-aarch64.tar.gz",
+          "size": 75498698,
+          "sha256": "cda2ba4648523cae5cdbe47d61f76c9d9df73ad913131cd3a165369534fd870c",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.1/msime-linux-wubi-0.18.1-linux-aarch64.tar.gz"
         },
         {
           "label": "水杉日语 · Debian 12+ / Ubuntu 22.04+ · deb",
           "arch": "x86_64",
-          "name": "msime-linux-japanese_0.18.0_amd64.deb",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.0/msime-linux-japanese_0.18.0_amd64.deb",
-          "size": 37797260,
-          "sha256": "933cf5523d821b9934ef65dd294f7e6bee6268aa567c19df4e02796236dac504",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.0/msime-linux-japanese_0.18.0_amd64.deb"
+          "name": "msime-linux-japanese_0.18.1_amd64.deb",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.1/msime-linux-japanese_0.18.1_amd64.deb",
+          "size": 37796532,
+          "sha256": "6fc3cb62b2f69c68799d5adb299ab8458a68104eac867d6ccd5b307fc5cf27d3",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.1/msime-linux-japanese_0.18.1_amd64.deb"
         },
         {
           "label": "水杉日语 · Debian 12+ / Ubuntu 22.04+ · deb",
           "arch": "aarch64",
-          "name": "msime-linux-japanese_0.18.0_arm64.deb",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.0/msime-linux-japanese_0.18.0_arm64.deb",
-          "size": 36326068,
-          "sha256": "8939a5914aed746e0c2a0bcbeea29aad3aa09a66b1380f1bbb87f12c02b9e3c2",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.0/msime-linux-japanese_0.18.0_arm64.deb"
+          "name": "msime-linux-japanese_0.18.1_arm64.deb",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.1/msime-linux-japanese_0.18.1_arm64.deb",
+          "size": 36316980,
+          "sha256": "7af16650a94019721be9dbf7be7c0331bb6a23f8eb6779ef406a11a91cde6a7b",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.1/msime-linux-japanese_0.18.1_arm64.deb"
         },
         {
           "label": "水杉日语 · Fedora 45 · rpm",
           "arch": "x86_64",
-          "name": "msime-linux-japanese-0.18.0-1.x86_64.rpm",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.0/msime-linux-japanese-0.18.0-1.x86_64.rpm",
-          "size": 38226369,
-          "sha256": "0c4ab795dd74e8a1bc98641568fd3b0fc2db9039c515ff8e460b688a2117997b",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.0/msime-linux-japanese-0.18.0-1.x86_64.rpm"
+          "name": "msime-linux-japanese-0.18.1-1.x86_64.rpm",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.1/msime-linux-japanese-0.18.1-1.x86_64.rpm",
+          "size": 38233701,
+          "sha256": "5bca836477985f7caf7b211024641197741d457106ac746854e723e2967c64a9",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.1/msime-linux-japanese-0.18.1-1.x86_64.rpm"
         },
         {
           "label": "水杉日语 · Fedora 45 · rpm",
           "arch": "aarch64",
-          "name": "msime-linux-japanese-0.18.0-1.aarch64.rpm",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.0/msime-linux-japanese-0.18.0-1.aarch64.rpm",
-          "size": 33969309,
-          "sha256": "ddf2220c1bf5f15a6ff21d41f1d5cd78ee24b069e712559b7edf37c84b5266f2",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.0/msime-linux-japanese-0.18.0-1.aarch64.rpm"
+          "name": "msime-linux-japanese-0.18.1-1.aarch64.rpm",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.1/msime-linux-japanese-0.18.1-1.aarch64.rpm",
+          "size": 33975169,
+          "sha256": "cbe690dc8b3779ac378514b25691ca70d0d798bba0385b45b9041bbd515ec398",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.1/msime-linux-japanese-0.18.1-1.aarch64.rpm"
         },
         {
           "label": "水杉日语 · Debian 12+ / Ubuntu 22.04+ · 不经 apt 解压 · tar.gz",
           "arch": "x86_64",
-          "name": "msime-linux-japanese-0.18.0-linux-x86_64.tar.gz",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.0/msime-linux-japanese-0.18.0-linux-x86_64.tar.gz",
-          "size": 72528655,
-          "sha256": "34e74fd5e8a8a908be6baa9efa04c7cd684e25b6927526ddc3c655809c2cbc2d",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.0/msime-linux-japanese-0.18.0-linux-x86_64.tar.gz"
+          "name": "msime-linux-japanese-0.18.1-linux-x86_64.tar.gz",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.1/msime-linux-japanese-0.18.1-linux-x86_64.tar.gz",
+          "size": 72515653,
+          "sha256": "4de4775ea1628dce7c168fafb923cfb8c74d25169096fcbb9afd9e47bce430c9",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.1/msime-linux-japanese-0.18.1-linux-x86_64.tar.gz"
         },
         {
           "label": "水杉日语 · Debian 12+ / Ubuntu 22.04+ · 不经 apt 解压 · tar.gz",
           "arch": "aarch64",
-          "name": "msime-linux-japanese-0.18.0-linux-aarch64.tar.gz",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.0/msime-linux-japanese-0.18.0-linux-aarch64.tar.gz",
-          "size": 71068782,
-          "sha256": "92f698b898c48b9036cd0b3e3d40d140a1da309c43f142fc3b0325e36e671747",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.0/msime-linux-japanese-0.18.0-linux-aarch64.tar.gz"
+          "name": "msime-linux-japanese-0.18.1-linux-aarch64.tar.gz",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.1/msime-linux-japanese-0.18.1-linux-aarch64.tar.gz",
+          "size": 71074590,
+          "sha256": "abd8e3ca67c57161afe0ec826274d264792f5bd4e85a7ba76496a501a389e60b",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.1/msime-linux-japanese-0.18.1-linux-aarch64.tar.gz"
         },
         {
           "label": "水杉越南语 · Debian 12+ / Ubuntu 22.04+ · deb",
           "arch": "x86_64",
-          "name": "msime-linux-vietnamese_0.18.0_amd64.deb",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.0/msime-linux-vietnamese_0.18.0_amd64.deb",
-          "size": 37794500,
-          "sha256": "3688fc1a65a849ed3da346313a3e815bebc42561ffd1c0cc1de1c65d11846806",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.0/msime-linux-vietnamese_0.18.0_amd64.deb"
+          "name": "msime-linux-vietnamese_0.18.1_amd64.deb",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.1/msime-linux-vietnamese_0.18.1_amd64.deb",
+          "size": 37800388,
+          "sha256": "e16f9a1023d4ac937e58c9b112600a331ecf4f8d46ab0cac5226a86ff22485f9",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.1/msime-linux-vietnamese_0.18.1_amd64.deb"
         },
         {
           "label": "水杉越南语 · Debian 12+ / Ubuntu 22.04+ · deb",
           "arch": "aarch64",
-          "name": "msime-linux-vietnamese_0.18.0_arm64.deb",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.0/msime-linux-vietnamese_0.18.0_arm64.deb",
-          "size": 36333472,
-          "sha256": "ffaa3e5f5af46278cf7e44d81f572671ccebd551d204f3f4e97bf25fd53d41e9",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.0/msime-linux-vietnamese_0.18.0_arm64.deb"
+          "name": "msime-linux-vietnamese_0.18.1_arm64.deb",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.1/msime-linux-vietnamese_0.18.1_arm64.deb",
+          "size": 36321452,
+          "sha256": "156ae9ac4d227e5caca00b194b6f31444c52364fef938aeb6821d92c5ba7657d",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.1/msime-linux-vietnamese_0.18.1_arm64.deb"
         },
         {
           "label": "水杉越南语 · Fedora 45 · rpm",
           "arch": "x86_64",
-          "name": "msime-linux-vietnamese-0.18.0-1.x86_64.rpm",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.0/msime-linux-vietnamese-0.18.0-1.x86_64.rpm",
-          "size": 38223633,
-          "sha256": "c2b760dd0b1889abc62c95f09b0ff08e3f35beffb89b2e102faed947bdae49fd",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.0/msime-linux-vietnamese-0.18.0-1.x86_64.rpm"
+          "name": "msime-linux-vietnamese-0.18.1-1.x86_64.rpm",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.1/msime-linux-vietnamese-0.18.1-1.x86_64.rpm",
+          "size": 38230125,
+          "sha256": "a357adde3bdc418344ecacc969c7b76f955ba3a8f88c2477215386d547a37e75",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.1/msime-linux-vietnamese-0.18.1-1.x86_64.rpm"
         },
         {
           "label": "水杉越南语 · Fedora 45 · rpm",
           "arch": "aarch64",
-          "name": "msime-linux-vietnamese-0.18.0-1.aarch64.rpm",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.0/msime-linux-vietnamese-0.18.0-1.aarch64.rpm",
-          "size": 33968061,
-          "sha256": "113d6b7dd682ea2442b6838b47d0f16b47ec9cb9b28982bdf50c6a599e00e606",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.0/msime-linux-vietnamese-0.18.0-1.aarch64.rpm"
+          "name": "msime-linux-vietnamese-0.18.1-1.aarch64.rpm",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.1/msime-linux-vietnamese-0.18.1-1.aarch64.rpm",
+          "size": 33975865,
+          "sha256": "8ab8a38923d617e7cce277311b549b06f7fd65e0ef98a4d34c83a81f56afa780",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.1/msime-linux-vietnamese-0.18.1-1.aarch64.rpm"
         },
         {
           "label": "水杉越南语 · Debian 12+ / Ubuntu 22.04+ · 不经 apt 解压 · tar.gz",
           "arch": "x86_64",
-          "name": "msime-linux-vietnamese-0.18.0-linux-x86_64.tar.gz",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.0/msime-linux-vietnamese-0.18.0-linux-x86_64.tar.gz",
-          "size": 72530510,
-          "sha256": "37757d06c9316aaa552fd242688b3b589700cdf97ada41a7ffa0c7940a66e1ce",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.0/msime-linux-vietnamese-0.18.0-linux-x86_64.tar.gz"
+          "name": "msime-linux-vietnamese-0.18.1-linux-x86_64.tar.gz",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.1/msime-linux-vietnamese-0.18.1-linux-x86_64.tar.gz",
+          "size": 72518998,
+          "sha256": "f1b0e148eb0761794e32e11729e48859ba66a4c38c36651ae8a5b1268e05a56b",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.1/msime-linux-vietnamese-0.18.1-linux-x86_64.tar.gz"
         },
         {
           "label": "水杉越南语 · Debian 12+ / Ubuntu 22.04+ · 不经 apt 解压 · tar.gz",
           "arch": "aarch64",
-          "name": "msime-linux-vietnamese-0.18.0-linux-aarch64.tar.gz",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.0/msime-linux-vietnamese-0.18.0-linux-aarch64.tar.gz",
-          "size": 71065926,
-          "sha256": "6b1f49abf317b15eb24d641a0d095c219e6824b30323e4a60869b32194a665a9",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.0/msime-linux-vietnamese-0.18.0-linux-aarch64.tar.gz"
+          "name": "msime-linux-vietnamese-0.18.1-linux-aarch64.tar.gz",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.1/msime-linux-vietnamese-0.18.1-linux-aarch64.tar.gz",
+          "size": 71064660,
+          "sha256": "038a7aebe60a4c351be58d64f7f964395be4c8d2330ae82e75534af4b1d426cb",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.1/msime-linux-vietnamese-0.18.1-linux-aarch64.tar.gz"
         },
         {
           "label": "水杉藏文 · Debian 12+ / Ubuntu 22.04+ · deb",
           "arch": "x86_64",
-          "name": "msime-linux-tibetan_0.18.0_amd64.deb",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.0/msime-linux-tibetan_0.18.0_amd64.deb",
-          "size": 37848248,
-          "sha256": "9b4a5f389c97e24fa322310979af348c8c5cb1b263b10e68fd40e28b110668c9",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.0/msime-linux-tibetan_0.18.0_amd64.deb"
+          "name": "msime-linux-tibetan_0.18.1_amd64.deb",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.1/msime-linux-tibetan_0.18.1_amd64.deb",
+          "size": 37802580,
+          "sha256": "a83da6ee3a52afb29cb0e5e3b058d1a50a9cb88b7330aae46e070f9f1d28110a",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.1/msime-linux-tibetan_0.18.1_amd64.deb"
         },
         {
           "label": "水杉藏文 · Debian 12+ / Ubuntu 22.04+ · deb",
           "arch": "aarch64",
-          "name": "msime-linux-tibetan_0.18.0_arm64.deb",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.0/msime-linux-tibetan_0.18.0_arm64.deb",
-          "size": 36322372,
-          "sha256": "f84c5f86d6d02864ca1180e47507a0ce4f43fe9692e21ac5919e0d1e949621c2",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.0/msime-linux-tibetan_0.18.0_arm64.deb"
+          "name": "msime-linux-tibetan_0.18.1_arm64.deb",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.1/msime-linux-tibetan_0.18.1_arm64.deb",
+          "size": 36316304,
+          "sha256": "567eefc1734cbf712b2938a3bb8d88d059bdea935e03f66d72d5c7ccc432453b",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.1/msime-linux-tibetan_0.18.1_arm64.deb"
         },
         {
           "label": "水杉藏文 · Fedora 45 · rpm",
           "arch": "x86_64",
-          "name": "msime-linux-tibetan-0.18.0-1.x86_64.rpm",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.0/msime-linux-tibetan-0.18.0-1.x86_64.rpm",
-          "size": 38216433,
-          "sha256": "a4952ec46dae04c8c6e9cda4ed1b89cd193256a35c21e6eec9956fc30bd7eca1",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.0/msime-linux-tibetan-0.18.0-1.x86_64.rpm"
+          "name": "msime-linux-tibetan-0.18.1-1.x86_64.rpm",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.1/msime-linux-tibetan-0.18.1-1.x86_64.rpm",
+          "size": 38240893,
+          "sha256": "f874cf9051d8c3e8c6bf35b012f9cb0e3eb6586d3dc0be98ac8d91f4032f19e1",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.1/msime-linux-tibetan-0.18.1-1.x86_64.rpm"
         },
         {
           "label": "水杉藏文 · Fedora 45 · rpm",
           "arch": "aarch64",
-          "name": "msime-linux-tibetan-0.18.0-1.aarch64.rpm",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.0/msime-linux-tibetan-0.18.0-1.aarch64.rpm",
-          "size": 33967873,
-          "sha256": "1f4cdf10152af4c744d9ed049ac9da36e2caba008c2587d27748a7c36380803a",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.0/msime-linux-tibetan-0.18.0-1.aarch64.rpm"
+          "name": "msime-linux-tibetan-0.18.1-1.aarch64.rpm",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.1/msime-linux-tibetan-0.18.1-1.aarch64.rpm",
+          "size": 33973569,
+          "sha256": "395195fc0f6a0a2ad2830fd66f63701dbb43726e2fd706dcc85b0f9840f77e8e",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.1/msime-linux-tibetan-0.18.1-1.aarch64.rpm"
         },
         {
           "label": "水杉藏文 · Debian 12+ / Ubuntu 22.04+ · 不经 apt 解压 · tar.gz",
           "arch": "x86_64",
-          "name": "msime-linux-tibetan-0.18.0-linux-x86_64.tar.gz",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.0/msime-linux-tibetan-0.18.0-linux-x86_64.tar.gz",
-          "size": 72529011,
-          "sha256": "5cb6b6f3aabede6b35c4dc7ad276e4620568ca1e8c325833e7810cab901ad0ec",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.0/msime-linux-tibetan-0.18.0-linux-x86_64.tar.gz"
+          "name": "msime-linux-tibetan-0.18.1-linux-x86_64.tar.gz",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.1/msime-linux-tibetan-0.18.1-linux-x86_64.tar.gz",
+          "size": 72519579,
+          "sha256": "5c0fccd9472a3489e78a11906e6a02a9871e2c29ee1eadd6369ca74151db90c0",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.1/msime-linux-tibetan-0.18.1-linux-x86_64.tar.gz"
         },
         {
           "label": "水杉藏文 · Debian 12+ / Ubuntu 22.04+ · 不经 apt 解压 · tar.gz",
           "arch": "aarch64",
-          "name": "msime-linux-tibetan-0.18.0-linux-aarch64.tar.gz",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.0/msime-linux-tibetan-0.18.0-linux-aarch64.tar.gz",
-          "size": 71063300,
-          "sha256": "7c4225f363b5bb7963b2a297aa89da0f7d9d0b94638c82ebfacb390a85875b11",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.0/msime-linux-tibetan-0.18.0-linux-aarch64.tar.gz"
+          "name": "msime-linux-tibetan-0.18.1-linux-aarch64.tar.gz",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/linux-v0.18.1/msime-linux-tibetan-0.18.1-linux-aarch64.tar.gz",
+          "size": 71068363,
+          "sha256": "991609cc107e6ac9549e6eca875b42e6c1d4e9b222a024fb6abb84e11964177f",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/linux-v0.18.1/msime-linux-tibetan-0.18.1-linux-aarch64.tar.gz"
         }
       ],
       "preview": null,
@@ -603,13 +603,13 @@
     ]
   },
   "downloadStats": {
-    "total": 101195,
+    "total": 101263,
     "platforms": {
-      "windows": 53948,
+      "windows": 53966,
       "windowsRust": 4526,
       "windows7": 825,
-      "macos": 8097,
-      "linux": 20783,
+      "macos": 8103,
+      "linux": 20827,
       "android": 11721,
       "harmony": 1295
     }
@@ -11707,7 +11707,7 @@
       "repository": "metasequoiaime/msime",
       "id": 767359899,
       "name": "msime-macos-0.60.1-universal.pkg",
-      "download_count": 274
+      "download_count": 276
     },
     {
       "repository": "metasequoiaime/msime",
@@ -14041,7 +14041,7 @@
       "repository": "metasequoiaime/msime",
       "id": 811260354,
       "name": "msime-macos-0.61.0-universal.pkg",
-      "download_count": 37
+      "download_count": 41
     },
     {
       "repository": "metasequoiaime/msime",
@@ -14131,7 +14131,7 @@
       "repository": "metasequoiaime/msime",
       "id": 811677764,
       "name": "msime-linux_0.18.0_amd64.deb",
-      "download_count": 39
+      "download_count": 43
     },
     {
       "repository": "metasequoiaime/msime",
@@ -14282,6 +14282,234 @@
       "id": 811678484,
       "name": "msime-linux-wubi-0.18.0-linux-x86_64.tar.gz",
       "download_count": 3
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 812832107,
+      "name": "msime-linux-japanese_0.18.1_arm64.deb",
+      "download_count": 1
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 812832109,
+      "name": "msime-linux-legacy_0.18.1_arm64.deb",
+      "download_count": 2
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 812832111,
+      "name": "msime-linux-japanese_0.18.1_amd64.deb",
+      "download_count": 1
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 812832117,
+      "name": "msime-linux-pinyin_0.18.1_amd64.deb",
+      "download_count": 2
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 812832118,
+      "name": "msime-linux-legacy_0.18.1_amd64.deb",
+      "download_count": 2
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 812832292,
+      "name": "msime-linux-pinyin_0.18.1_arm64.deb",
+      "download_count": 2
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 812832320,
+      "name": "msime-linux-tibetan_0.18.1_amd64.deb",
+      "download_count": 1
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 812832325,
+      "name": "msime-linux-vietnamese_0.18.1_amd64.deb",
+      "download_count": 1
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 812832332,
+      "name": "msime-linux-tibetan_0.18.1_arm64.deb",
+      "download_count": 1
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 812832355,
+      "name": "msime-linux-vietnamese_0.18.1_arm64.deb",
+      "download_count": 2
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 812832449,
+      "name": "msime-linux-wubi_0.18.1_amd64.deb",
+      "download_count": 1
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 812832479,
+      "name": "msime-linux_0.18.1_amd64.deb",
+      "download_count": 2
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 812832488,
+      "name": "msime-linux_0.18.1_arm64.deb",
+      "download_count": 2
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 812832489,
+      "name": "msime-linux-wubi_0.18.1_arm64.deb",
+      "download_count": 0
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 812832490,
+      "name": "msime-linux-0.18.1-1.aarch64.rpm",
+      "download_count": 3
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 812832614,
+      "name": "msime-linux-0.18.1-1.x86_64.rpm",
+      "download_count": 1
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 812832676,
+      "name": "msime-linux-japanese-0.18.1-1.aarch64.rpm",
+      "download_count": 0
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 812832711,
+      "name": "msime-linux-japanese-0.18.1-1.x86_64.rpm",
+      "download_count": 0
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 812832716,
+      "name": "msime-linux-pinyin-0.18.1-1.aarch64.rpm",
+      "download_count": 1
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 812832720,
+      "name": "msime-linux-pinyin-0.18.1-1.x86_64.rpm",
+      "download_count": 1
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 812832835,
+      "name": "msime-linux-tibetan-0.18.1-1.aarch64.rpm",
+      "download_count": 0
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 812832856,
+      "name": "msime-linux-tibetan-0.18.1-1.x86_64.rpm",
+      "download_count": 0
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 812832895,
+      "name": "msime-linux-vietnamese-0.18.1-1.aarch64.rpm",
+      "download_count": 1
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 812832928,
+      "name": "msime-linux-vietnamese-0.18.1-1.x86_64.rpm",
+      "download_count": 1
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 812832977,
+      "name": "msime-linux-wubi-0.18.1-1.aarch64.rpm",
+      "download_count": 0
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 812833022,
+      "name": "msime-linux-wubi-0.18.1-1.x86_64.rpm",
+      "download_count": 0
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 812833057,
+      "name": "msime-linux-0.18.1-linux-aarch64.tar.gz",
+      "download_count": 1
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 812833061,
+      "name": "msime-linux-0.18.1-linux-x86_64.tar.gz",
+      "download_count": 1
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 812833120,
+      "name": "msime-linux-japanese-0.18.1-linux-aarch64.tar.gz",
+      "download_count": 1
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 812833165,
+      "name": "msime-linux-japanese-0.18.1-linux-x86_64.tar.gz",
+      "download_count": 1
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 812833173,
+      "name": "msime-linux-pinyin-0.18.1-linux-aarch64.tar.gz",
+      "download_count": 1
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 812833284,
+      "name": "msime-linux-pinyin-0.18.1-linux-x86_64.tar.gz",
+      "download_count": 1
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 812833364,
+      "name": "msime-linux-tibetan-0.18.1-linux-aarch64.tar.gz",
+      "download_count": 1
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 812833366,
+      "name": "msime-linux-tibetan-0.18.1-linux-x86_64.tar.gz",
+      "download_count": 1
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 812833376,
+      "name": "msime-linux-vietnamese-0.18.1-linux-aarch64.tar.gz",
+      "download_count": 1
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 812833425,
+      "name": "msime-linux-vietnamese-0.18.1-linux-x86_64.tar.gz",
+      "download_count": 1
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 812833592,
+      "name": "msime-linux-wubi-0.18.1-linux-aarch64.tar.gz",
+      "download_count": 1
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 812833619,
+      "name": "msime-linux-wubi-0.18.1-linux-x86_64.tar.gz",
+      "download_count": 1
     },
     {
       "repository": "metasequoiaime/msime-linux",
@@ -15151,7 +15379,7 @@
       "repository": "metasequoiaime/msime-windows",
       "id": 759728802,
       "name": "MetasequoiaIME_Setup_v0.14.1.exe",
-      "download_count": 4658
+      "download_count": 4676
     },
     {
       "repository": "metasequoiaime/msime-windows",
@@ -15161,19 +15389,19 @@
     }
   ],
   "mirrorDownloadStats": {
-    "total": 37321,
+    "total": 37344,
     "platforms": {
-      "android": 6074,
+      "android": 6076,
       "harmony": 107,
-      "linux": 2614,
+      "linux": 2621,
       "macos": 1277,
-      "windows": 23578,
-      "windowsRust": 3671
+      "windows": 23585,
+      "windowsRust": 3678
     },
-    "generatedAt": "2026-11-30T13:37:22.246764Z"
+    "generatedAt": "2026-11-30T13:58:35.000463Z"
   },
   "pgyerDownloadStats": {
-    "generatedAt": "2026-11-30T13:37:21.586Z",
+    "generatedAt": "2026-11-30T13:58:34.494Z",
     "total": 8136,
     "builds": [
       {
@@ -15255,7 +15483,7 @@
     ]
   },
   "npmDownloadStats": {
-    "generatedAt": "2026-11-30T13:37:22.577Z",
+    "generatedAt": "2026-11-30T13:58:35.363Z",
     "downloads": 5121,
     "periodStart": "2025-11-30",
     "periodEnd": "2026-11-30"
