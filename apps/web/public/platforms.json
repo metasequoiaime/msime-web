@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:20:25.483Z",
+  "generatedAt": "2026-11-30T05:22:51.771Z",
   "platforms": {
     "windows": {
       "repository": "metasequoiaime/MSIME-Windows",
@@ -64,65 +64,65 @@
     },
     "macos": {
       "repository": "metasequoiaime/msime",
-      "version": "0.60.1",
-      "releaseUrl": "https://github.com/metasequoiaime/msime/releases/tag/macos-v0.60.1",
-      "publishedAt": "2026-11-19T11:08:04Z",
+      "version": "0.61.0",
+      "releaseUrl": "https://github.com/metasequoiaime/msime/releases/tag/macos-v0.61.0",
+      "publishedAt": "2026-11-30T05:22:19Z",
       "prerelease": false,
       "signed": null,
       "downloads": [
         {
           "label": "通用 · pkg",
           "arch": "Universal",
-          "name": "msime-macos-0.60.1-universal.pkg",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/macos-v0.60.1/msime-macos-0.60.1-universal.pkg",
-          "size": 170623013,
-          "sha256": "8d62c5ffca39fba57d5abdaa94f0a6a28832c6ae216df602b39e0a02205edf79",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/macos-v0.60.1/msime-macos-0.60.1-universal.pkg"
+          "name": "msime-macos-0.61.0-universal.pkg",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/macos-v0.61.0/msime-macos-0.61.0-universal.pkg",
+          "size": 171667554,
+          "sha256": "98dce978f1c556591bd122013118bdf5595cfa89ec644e55707191571fb623be",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/macos-v0.61.0/msime-macos-0.61.0-universal.pkg"
         },
         {
           "label": "水杉拼音 · pkg",
           "arch": "Universal",
-          "name": "msime-macos-pinyin-0.60.1-universal.pkg",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/macos-v0.60.1/msime-macos-pinyin-0.60.1-universal.pkg",
-          "size": 171376568,
-          "sha256": "eb1b8cfa145fb3673737e08cb6b62f7d3c27af7fc29e8435a0aaa41eb7a7ddfe",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/macos-v0.60.1/msime-macos-pinyin-0.60.1-universal.pkg"
+          "name": "msime-macos-pinyin-0.61.0-universal.pkg",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/macos-v0.61.0/msime-macos-pinyin-0.61.0-universal.pkg",
+          "size": 172160844,
+          "sha256": "dc8c53984c2501d8f397fbc696ebe4f34aadef1d7ee49509232604e9c89a0a00",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/macos-v0.61.0/msime-macos-pinyin-0.61.0-universal.pkg"
         },
         {
           "label": "水杉五笔 · pkg",
           "arch": "Universal",
-          "name": "msime-macos-wubi-0.60.1-universal.pkg",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/macos-v0.60.1/msime-macos-wubi-0.60.1-universal.pkg",
-          "size": 182132263,
-          "sha256": "fc1c940ffdeb90b6ef304ba0e1d47022f9e5c729768d019b628e52ab56b00cb8",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/macos-v0.60.1/msime-macos-wubi-0.60.1-universal.pkg"
+          "name": "msime-macos-wubi-0.61.0-universal.pkg",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/macos-v0.61.0/msime-macos-wubi-0.61.0-universal.pkg",
+          "size": 182776999,
+          "sha256": "9ff4b33ffa0a39e4f9ab558f342b1b68d49bb742aa7d1881c935895127bc42b6",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/macos-v0.61.0/msime-macos-wubi-0.61.0-universal.pkg"
         },
         {
           "label": "水杉日语 · pkg",
           "arch": "Universal",
-          "name": "msime-macos-japanese-0.60.1-universal.pkg",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/macos-v0.60.1/msime-macos-japanese-0.60.1-universal.pkg",
-          "size": 100631046,
-          "sha256": "6d8c0dd6be21e7840095bfd6d3906166e090c929fd6a368633c2d5653208432c",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/macos-v0.60.1/msime-macos-japanese-0.60.1-universal.pkg"
+          "name": "msime-macos-japanese-0.61.0-universal.pkg",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/macos-v0.61.0/msime-macos-japanese-0.61.0-universal.pkg",
+          "size": 101288143,
+          "sha256": "95a3a23cdea272af466eb66af9a2c01fefd2c7577003ff7a1d302e8ba59b549e",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/macos-v0.61.0/msime-macos-japanese-0.61.0-universal.pkg"
         },
         {
           "label": "水杉越南语 · pkg",
           "arch": "Universal",
-          "name": "msime-macos-vietnamese-0.60.1-universal.pkg",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/macos-v0.60.1/msime-macos-vietnamese-0.60.1-universal.pkg",
-          "size": 100684447,
-          "sha256": "591597fcb4e3af13b7751a3538fe6b10bf2fe14a9de1a5c2e3360e661b7d9746",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/macos-v0.60.1/msime-macos-vietnamese-0.60.1-universal.pkg"
+          "name": "msime-macos-vietnamese-0.61.0-universal.pkg",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/macos-v0.61.0/msime-macos-vietnamese-0.61.0-universal.pkg",
+          "size": 101448503,
+          "sha256": "b7157db916df173ae44980f37393f813709f5ce2384bde24f04c5b6487800f9d",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/macos-v0.61.0/msime-macos-vietnamese-0.61.0-universal.pkg"
         },
         {
           "label": "水杉藏文 · pkg",
           "arch": "Universal",
-          "name": "msime-macos-tibetan-0.60.1-universal.pkg",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/macos-v0.60.1/msime-macos-tibetan-0.60.1-universal.pkg",
-          "size": 100678750,
-          "sha256": "7f0953554c1e915df7c7429ef480ec6026ec0db59c9534c8b7ed004d87138660",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/macos-v0.60.1/msime-macos-tibetan-0.60.1-universal.pkg"
+          "name": "msime-macos-tibetan-0.61.0-universal.pkg",
+          "url": "https://github.com/metasequoiaime/msime/releases/download/macos-v0.61.0/msime-macos-tibetan-0.61.0-universal.pkg",
+          "size": 101453872,
+          "sha256": "f751936635272d2aefefae377e3192c8a4145e14c25dcedeb35231307a5242bd",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/macos-v0.61.0/msime-macos-tibetan-0.61.0-universal.pkg"
         }
       ],
       "preview": null,
@@ -603,14 +603,14 @@
     ]
   },
   "downloadStats": {
-    "total": 100610,
+    "total": 100636,
     "platforms": {
-      "windows": 53823,
-      "windowsRust": 4484,
+      "windows": 53836,
+      "windowsRust": 4492,
       "windows7": 823,
       "macos": 8015,
       "linux": 20529,
-      "android": 11651,
+      "android": 11656,
       "harmony": 1285
     }
   },
@@ -11011,7 +11011,7 @@
       "repository": "metasequoiaime/msime",
       "id": 757618035,
       "name": "msime-android.apk",
-      "download_count": 236
+      "download_count": 238
     },
     {
       "repository": "metasequoiaime/msime",
@@ -11497,7 +11497,7 @@
       "repository": "metasequoiaime/msime",
       "id": 762437014,
       "name": "msime-android.apk",
-      "download_count": 953
+      "download_count": 954
     },
     {
       "repository": "metasequoiaime/msime",
@@ -11725,7 +11725,7 @@
       "repository": "metasequoiaime/msime",
       "id": 768571934,
       "name": "MetasequoiaIME-Full_Setup_v0.6.1.exe",
-      "download_count": 663
+      "download_count": 669
     },
     {
       "repository": "metasequoiaime/msime",
@@ -13543,7 +13543,7 @@
       "repository": "metasequoiaime/msime",
       "id": 803002825,
       "name": "msime-android-pinyin-nightly.46091848533.1.apk",
-      "download_count": 9
+      "download_count": 11
     },
     {
       "repository": "metasequoiaime/msime",
@@ -13993,7 +13993,7 @@
       "repository": "metasequoiaime/msime",
       "id": 810633263,
       "name": "MetasequoiaIME-Full_Setup_v0.6.1-nightly.46324994387.1.exe",
-      "download_count": 5
+      "download_count": 7
     },
     {
       "repository": "metasequoiaime/msime",
@@ -14017,6 +14017,42 @@
       "repository": "metasequoiaime/msime",
       "id": 810633826,
       "name": "MetasequoiaIME-Wubi_Setup_v0.6.1-nightly.46324994387.1.exe",
+      "download_count": 0
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 811260349,
+      "name": "msime-macos-vietnamese-0.61.0-universal.pkg",
+      "download_count": 0
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 811260350,
+      "name": "msime-macos-pinyin-0.61.0-universal.pkg",
+      "download_count": 0
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 811260352,
+      "name": "msime-macos-tibetan-0.61.0-universal.pkg",
+      "download_count": 0
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 811260354,
+      "name": "msime-macos-0.61.0-universal.pkg",
+      "download_count": 0
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 811260357,
+      "name": "msime-macos-japanese-0.61.0-universal.pkg",
+      "download_count": 0
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 811260678,
+      "name": "msime-macos-wubi-0.61.0-universal.pkg",
       "download_count": 0
     },
     {
@@ -14875,19 +14911,19 @@
       "repository": "metasequoiaime/msime-windows",
       "id": 708052861,
       "name": "MetasequoiaIME_Setup_v0.13.2.exe",
-      "download_count": 4527
+      "download_count": 4528
     },
     {
       "repository": "metasequoiaime/msime-windows",
       "id": 755142634,
       "name": "MetasequoiaIME_Setup_v0.14.0.exe",
-      "download_count": 821
+      "download_count": 822
     },
     {
       "repository": "metasequoiaime/msime-windows",
       "id": 759728802,
       "name": "MetasequoiaIME_Setup_v0.14.1.exe",
-      "download_count": 4535
+      "download_count": 4546
     },
     {
       "repository": "metasequoiaime/msime-windows",
@@ -14897,19 +14933,19 @@
     }
   ],
   "mirrorDownloadStats": {
-    "total": 36943,
+    "total": 36971,
     "platforms": {
-      "android": 6041,
+      "android": 6046,
       "harmony": 107,
       "linux": 2542,
       "macos": 1277,
-      "windows": 23356,
-      "windowsRust": 3620
+      "windows": 23375,
+      "windowsRust": 3624
     },
-    "generatedAt": "2026-11-30T04:20:24.62165Z"
+    "generatedAt": "2026-11-30T05:22:50.919965Z"
   },
   "pgyerDownloadStats": {
-    "generatedAt": "2026-11-30T04:20:24.142Z",
+    "generatedAt": "2026-11-30T05:22:50.785Z",
     "total": 8101,
     "builds": [
       {
@@ -14991,7 +15027,7 @@
     ]
   },
   "npmDownloadStats": {
-    "generatedAt": "2026-11-30T04:20:24.963Z",
+    "generatedAt": "2026-11-30T05:22:51.202Z",
     "downloads": 5082,
     "periodStart": "2025-11-30",
     "periodEnd": "2026-11-30"
