@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T12:15:34.967Z",
+  "generatedAt": "2026-11-30T13:09:29.958Z",
   "platforms": {
     "windows": {
       "repository": "metasequoiaime/MSIME-Windows",
@@ -603,15 +603,15 @@
     ]
   },
   "downloadStats": {
-    "total": 101116,
+    "total": 101177,
     "platforms": {
-      "windows": 53932,
-      "windowsRust": 4522,
+      "windows": 53937,
+      "windowsRust": 4523,
       "windows7": 825,
-      "macos": 8089,
-      "linux": 20740,
-      "android": 11714,
-      "harmony": 1294
+      "macos": 8094,
+      "linux": 20782,
+      "android": 11721,
+      "harmony": 1295
     }
   },
   "downloadHistory": [
@@ -10903,7 +10903,7 @@
       "repository": "metasequoiaime/msime",
       "id": 756874183,
       "name": "msime-harmony-0.5.0.hap",
-      "download_count": 285
+      "download_count": 286
     },
     {
       "repository": "metasequoiaime/msime",
@@ -11467,25 +11467,25 @@
       "repository": "metasequoiaime/msime",
       "id": 762436764,
       "name": "msime-android-japanese.apk",
-      "download_count": 109
+      "download_count": 110
     },
     {
       "repository": "metasequoiaime/msime",
       "id": 762436769,
       "name": "msime-android-pinyin.apk",
-      "download_count": 235
+      "download_count": 236
     },
     {
       "repository": "metasequoiaime/msime",
       "id": 762436770,
       "name": "msime-android-wubi.apk",
-      "download_count": 247
+      "download_count": 249
     },
     {
       "repository": "metasequoiaime/msime",
       "id": 762436771,
       "name": "msime-android-tibetan.apk",
-      "download_count": 113
+      "download_count": 114
     },
     {
       "repository": "metasequoiaime/msime",
@@ -11497,7 +11497,7 @@
       "repository": "metasequoiaime/msime",
       "id": 762437014,
       "name": "msime-android.apk",
-      "download_count": 967
+      "download_count": 969
     },
     {
       "repository": "metasequoiaime/msime",
@@ -13993,7 +13993,7 @@
       "repository": "metasequoiaime/msime",
       "id": 810633263,
       "name": "MetasequoiaIME-Full_Setup_v0.6.1-nightly.46324994387.1.exe",
-      "download_count": 16
+      "download_count": 17
     },
     {
       "repository": "metasequoiaime/msime",
@@ -14023,19 +14023,19 @@
       "repository": "metasequoiaime/msime",
       "id": 811260349,
       "name": "msime-macos-vietnamese-0.61.0-universal.pkg",
-      "download_count": 4
+      "download_count": 5
     },
     {
       "repository": "metasequoiaime/msime",
       "id": 811260350,
       "name": "msime-macos-pinyin-0.61.0-universal.pkg",
-      "download_count": 12
+      "download_count": 13
     },
     {
       "repository": "metasequoiaime/msime",
       "id": 811260352,
       "name": "msime-macos-tibetan-0.61.0-universal.pkg",
-      "download_count": 6
+      "download_count": 7
     },
     {
       "repository": "metasequoiaime/msime",
@@ -14047,49 +14047,49 @@
       "repository": "metasequoiaime/msime",
       "id": 811260357,
       "name": "msime-macos-japanese-0.61.0-universal.pkg",
-      "download_count": 4
+      "download_count": 5
     },
     {
       "repository": "metasequoiaime/msime",
       "id": 811260678,
       "name": "msime-macos-wubi-0.61.0-universal.pkg",
-      "download_count": 8
+      "download_count": 9
     },
     {
       "repository": "metasequoiaime/msime",
       "id": 811677518,
       "name": "msime-linux-japanese_0.18.0_amd64.deb",
-      "download_count": 3
+      "download_count": 4
     },
     {
       "repository": "metasequoiaime/msime",
       "id": 811677519,
       "name": "msime-linux-pinyin_0.18.0_amd64.deb",
-      "download_count": 5
+      "download_count": 6
     },
     {
       "repository": "metasequoiaime/msime",
       "id": 811677521,
       "name": "msime-linux-japanese_0.18.0_arm64.deb",
-      "download_count": 2
+      "download_count": 3
     },
     {
       "repository": "metasequoiaime/msime",
       "id": 811677522,
       "name": "msime-linux-legacy_0.18.0_amd64.deb",
-      "download_count": 2
+      "download_count": 3
     },
     {
       "repository": "metasequoiaime/msime",
       "id": 811677525,
       "name": "msime-linux-legacy_0.18.0_arm64.deb",
-      "download_count": 2
+      "download_count": 3
     },
     {
       "repository": "metasequoiaime/msime",
       "id": 811677605,
       "name": "msime-linux-pinyin_0.18.0_arm64.deb",
-      "download_count": 4
+      "download_count": 5
     },
     {
       "repository": "metasequoiaime/msime",
@@ -14101,97 +14101,97 @@
       "repository": "metasequoiaime/msime",
       "id": 811677639,
       "name": "msime-linux-tibetan_0.18.0_arm64.deb",
-      "download_count": 2
+      "download_count": 3
     },
     {
       "repository": "metasequoiaime/msime",
       "id": 811677642,
       "name": "msime-linux-vietnamese_0.18.0_amd64.deb",
-      "download_count": 2
+      "download_count": 3
     },
     {
       "repository": "metasequoiaime/msime",
       "id": 811677719,
       "name": "msime-linux-vietnamese_0.18.0_arm64.deb",
-      "download_count": 2
+      "download_count": 3
     },
     {
       "repository": "metasequoiaime/msime",
       "id": 811677754,
       "name": "msime-linux-wubi_0.18.0_amd64.deb",
-      "download_count": 2
+      "download_count": 3
     },
     {
       "repository": "metasequoiaime/msime",
       "id": 811677763,
       "name": "msime-linux-wubi_0.18.0_arm64.deb",
-      "download_count": 2
+      "download_count": 3
     },
     {
       "repository": "metasequoiaime/msime",
       "id": 811677764,
       "name": "msime-linux_0.18.0_amd64.deb",
-      "download_count": 32
+      "download_count": 38
     },
     {
       "repository": "metasequoiaime/msime",
       "id": 811677773,
       "name": "msime-linux_0.18.0_arm64.deb",
-      "download_count": 9
+      "download_count": 10
     },
     {
       "repository": "metasequoiaime/msime",
       "id": 811677788,
       "name": "msime-linux-0.18.0-1.aarch64.rpm",
-      "download_count": 3
+      "download_count": 4
     },
     {
       "repository": "metasequoiaime/msime",
       "id": 811677864,
       "name": "msime-linux-0.18.0-1.x86_64.rpm",
-      "download_count": 3
+      "download_count": 4
     },
     {
       "repository": "metasequoiaime/msime",
       "id": 811677873,
       "name": "msime-linux-japanese-0.18.0-1.aarch64.rpm",
-      "download_count": 2
+      "download_count": 3
     },
     {
       "repository": "metasequoiaime/msime",
       "id": 811677901,
       "name": "msime-linux-japanese-0.18.0-1.x86_64.rpm",
-      "download_count": 2
+      "download_count": 3
     },
     {
       "repository": "metasequoiaime/msime",
       "id": 811677921,
       "name": "msime-linux-pinyin-0.18.0-1.aarch64.rpm",
-      "download_count": 2
+      "download_count": 3
     },
     {
       "repository": "metasequoiaime/msime",
       "id": 811677932,
       "name": "msime-linux-pinyin-0.18.0-1.x86_64.rpm",
-      "download_count": 2
+      "download_count": 4
     },
     {
       "repository": "metasequoiaime/msime",
       "id": 811677961,
       "name": "msime-linux-tibetan-0.18.0-1.aarch64.rpm",
-      "download_count": 2
+      "download_count": 3
     },
     {
       "repository": "metasequoiaime/msime",
       "id": 811678008,
       "name": "msime-linux-tibetan-0.18.0-1.x86_64.rpm",
-      "download_count": 2
+      "download_count": 3
     },
     {
       "repository": "metasequoiaime/msime",
       "id": 811678016,
       "name": "msime-linux-vietnamese-0.18.0-1.aarch64.rpm",
-      "download_count": 2
+      "download_count": 3
     },
     {
       "repository": "metasequoiaime/msime",
@@ -14203,85 +14203,85 @@
       "repository": "metasequoiaime/msime",
       "id": 811678028,
       "name": "msime-linux-wubi-0.18.0-1.aarch64.rpm",
-      "download_count": 2
+      "download_count": 3
     },
     {
       "repository": "metasequoiaime/msime",
       "id": 811678036,
       "name": "msime-linux-wubi-0.18.0-1.x86_64.rpm",
-      "download_count": 2
+      "download_count": 3
     },
     {
       "repository": "metasequoiaime/msime",
       "id": 811678123,
       "name": "msime-linux-0.18.0-linux-aarch64.tar.gz",
-      "download_count": 2
+      "download_count": 3
     },
     {
       "repository": "metasequoiaime/msime",
       "id": 811678131,
       "name": "msime-linux-0.18.0-linux-x86_64.tar.gz",
-      "download_count": 3
+      "download_count": 4
     },
     {
       "repository": "metasequoiaime/msime",
       "id": 811678132,
       "name": "msime-linux-japanese-0.18.0-linux-aarch64.tar.gz",
-      "download_count": 2
+      "download_count": 3
     },
     {
       "repository": "metasequoiaime/msime",
       "id": 811678155,
       "name": "msime-linux-japanese-0.18.0-linux-x86_64.tar.gz",
-      "download_count": 2
+      "download_count": 3
     },
     {
       "repository": "metasequoiaime/msime",
       "id": 811678156,
       "name": "msime-linux-pinyin-0.18.0-linux-aarch64.tar.gz",
-      "download_count": 2
+      "download_count": 3
     },
     {
       "repository": "metasequoiaime/msime",
       "id": 811678310,
       "name": "msime-linux-pinyin-0.18.0-linux-x86_64.tar.gz",
-      "download_count": 2
+      "download_count": 3
     },
     {
       "repository": "metasequoiaime/msime",
       "id": 811678320,
       "name": "msime-linux-tibetan-0.18.0-linux-aarch64.tar.gz",
-      "download_count": 2
+      "download_count": 3
     },
     {
       "repository": "metasequoiaime/msime",
       "id": 811678333,
       "name": "msime-linux-tibetan-0.18.0-linux-x86_64.tar.gz",
-      "download_count": 2
+      "download_count": 3
     },
     {
       "repository": "metasequoiaime/msime",
       "id": 811678340,
       "name": "msime-linux-vietnamese-0.18.0-linux-aarch64.tar.gz",
-      "download_count": 2
+      "download_count": 3
     },
     {
       "repository": "metasequoiaime/msime",
       "id": 811678342,
       "name": "msime-linux-vietnamese-0.18.0-linux-x86_64.tar.gz",
-      "download_count": 2
+      "download_count": 3
     },
     {
       "repository": "metasequoiaime/msime",
       "id": 811678464,
       "name": "msime-linux-wubi-0.18.0-linux-aarch64.tar.gz",
-      "download_count": 2
+      "download_count": 3
     },
     {
       "repository": "metasequoiaime/msime",
       "id": 811678484,
       "name": "msime-linux-wubi-0.18.0-linux-x86_64.tar.gz",
-      "download_count": 2
+      "download_count": 3
     },
     {
       "repository": "metasequoiaime/msime-linux",
@@ -15151,7 +15151,7 @@
       "repository": "metasequoiaime/msime-windows",
       "id": 759728802,
       "name": "MetasequoiaIME_Setup_v0.14.1.exe",
-      "download_count": 4642
+      "download_count": 4647
     },
     {
       "repository": "metasequoiaime/msime-windows",
@@ -15161,20 +15161,20 @@
     }
   ],
   "mirrorDownloadStats": {
-    "total": 37236,
+    "total": 37304,
     "platforms": {
-      "android": 6070,
+      "android": 6074,
       "harmony": 107,
-      "linux": 2582,
+      "linux": 2612,
       "macos": 1277,
-      "windows": 23540,
-      "windowsRust": 3660
+      "windows": 23566,
+      "windowsRust": 3668
     },
-    "generatedAt": "2026-11-30T12:15:33.795009Z"
+    "generatedAt": "2026-11-30T13:09:28.893218Z"
   },
   "pgyerDownloadStats": {
-    "generatedAt": "2026-11-30T12:15:33.299Z",
-    "total": 8127,
+    "generatedAt": "2026-11-30T13:09:28.566Z",
+    "total": 8135,
     "builds": [
       {
         "id": "0c06140c932e34bd7048ed1eb31f358dbff0556f3e3399b578f75c11fa59b71f",
@@ -15206,11 +15206,11 @@
       },
       {
         "id": "8a66d63680170076ab5b84f47a0a5bfaa3b5de6b081d159e42ea963416a14b19",
-        "downloads": 146
+        "downloads": 147
       },
       {
         "id": "8b1ccf52ae441d3edb69d15df4d2e847f1c5ae5c897bf54f7b37d2ef3a214229",
-        "downloads": 950
+        "downloads": 957
       },
       {
         "id": "a857688b2ac9baf92450397d5105726782c2a1d75469fa0afa59200d2c03a984",
@@ -15255,7 +15255,7 @@
     ]
   },
   "npmDownloadStats": {
-    "generatedAt": "2026-11-30T12:15:34.141Z",
+    "generatedAt": "2026-11-30T13:09:29.221Z",
     "downloads": 5121,
     "periodStart": "2025-11-30",
     "periodEnd": "2026-11-30"
