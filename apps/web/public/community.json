@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T04:13:01.072Z",
-  "totalStars": 6191,
+  "generatedAt": "2026-12-01T23:10:04.970Z",
+  "totalStars": 6210,
   "repoCount": 9,
   "starHistory": [
     {
@@ -149,15 +149,15 @@
     },
     {
       "month": "2026-10",
-      "stars": 5274
+      "stars": 5271
     },
     {
       "month": "2026-11",
-      "stars": 6191
+      "stars": 6194
     },
     {
       "month": "2026-12",
-      "stars": 6191
+      "stars": 6210
     }
   ],
   "starSeries": [
@@ -310,7 +310,7 @@
         },
         {
           "date": "2026-10-31",
-          "stars": 3231
+          "stars": 3228
         },
         {
           "date": "2026-11-30",
@@ -318,7 +318,7 @@
         },
         {
           "date": "2026-12-01",
-          "stars": 3650
+          "stars": 3659
         }
       ]
     },
@@ -339,11 +339,11 @@
         },
         {
           "date": "2026-11-30",
-          "stars": 1525
+          "stars": 1528
         },
         {
           "date": "2026-12-01",
-          "stars": 1525
+          "stars": 1534
         }
       ]
     },
@@ -404,7 +404,7 @@
         },
         {
           "date": "2026-12-01",
-          "stars": 921
+          "stars": 922
         }
       ]
     },
@@ -823,20 +823,20 @@
       ]
     }
   ],
-  "starDelta30d": 858,
+  "starDelta30d": 880,
   "contributors": [
     {
       "login": "houko",
       "avatarUrl": "https://avatars.githubusercontent.com/u/12625278?v=4",
       "url": "https://github.com/houko",
-      "contributions": 27075,
+      "contributions": 27088,
       "repos": 8
     },
     {
       "login": "fanlusky",
       "avatarUrl": "https://avatars.githubusercontent.com/u/69321395?v=4",
       "url": "https://github.com/fanlusky",
-      "contributions": 2040,
+      "contributions": 2042,
       "repos": 7
     },
     {
@@ -850,7 +850,7 @@
       "login": "Tokisaki-Galaxy",
       "avatarUrl": "https://avatars.githubusercontent.com/u/61621971?v=4",
       "url": "https://github.com/Tokisaki-Galaxy",
-      "contributions": 149,
+      "contributions": 150,
       "repos": 3
     },
     {
