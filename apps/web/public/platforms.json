@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T23:19:36.869Z",
+  "generatedAt": "2026-12-06T00:50:28.004Z",
   "platforms": {
     "windows": {
       "repository": "metasequoiaime/MSIME-Windows",
@@ -603,14 +603,14 @@
     ]
   },
   "downloadStats": {
-    "total": 108028,
+    "total": 108041,
     "platforms": {
-      "windows": 56826,
+      "windows": 56830,
       "windowsRust": 4913,
       "windows7": 922,
-      "macos": 8579,
+      "macos": 8580,
       "linux": 22812,
-      "android": 12590,
+      "android": 12598,
       "harmony": 1386
     }
   },
@@ -14041,7 +14041,7 @@
       "repository": "metasequoiaime/msime",
       "id": 811260354,
       "name": "msime-macos-0.61.0-universal.pkg",
-      "download_count": 197
+      "download_count": 198
     },
     {
       "repository": "metasequoiaime/msime",
@@ -15295,7 +15295,7 @@
       "repository": "metasequoiaime/msime",
       "id": 836613961,
       "name": "msime-android.apk",
-      "download_count": 138
+      "download_count": 146
     },
     {
       "repository": "metasequoiaime/msime-linux",
@@ -16189,7 +16189,7 @@
       "repository": "metasequoiaime/msime-windows",
       "id": 827387963,
       "name": "MetasequoiaIME_Setup_v0.15.0.exe",
-      "download_count": 1996
+      "download_count": 2000
     },
     {
       "repository": "metasequoiaime/msime-windows",
@@ -16199,20 +16199,20 @@
     }
   ],
   "mirrorDownloadStats": {
-    "total": 41533,
+    "total": 41559,
     "platforms": {
-      "android": 6649,
+      "android": 6660,
       "harmony": 111,
-      "linux": 3018,
+      "linux": 3019,
       "macos": 1277,
-      "windows": 26086,
+      "windows": 26100,
       "windowsRust": 4392
     },
-    "generatedAt": "2026-12-05T23:19:34.709281Z"
+    "generatedAt": "2026-12-06T00:50:26.770231Z"
   },
   "pgyerDownloadStats": {
-    "generatedAt": "2026-12-05T23:19:34.209Z",
-    "total": 8509,
+    "generatedAt": "2026-12-06T00:50:26.449Z",
+    "total": 8512,
     "builds": [
       {
         "id": "0c06140c932e34bd7048ed1eb31f358dbff0556f3e3399b578f75c11fa59b71f",
@@ -16276,7 +16276,7 @@
       },
       {
         "id": "dbff2f1788a5f6e1607f5a14f50f466ecf2558ac982b338963417cd909a3ed19",
-        "downloads": 52
+        "downloads": 55
       },
       {
         "id": "e11693764ee4687eca2f8a2f0c0b800988888fc778801863e6afef32bfb02d7b",
@@ -16297,9 +16297,9 @@
     ]
   },
   "npmDownloadStats": {
-    "generatedAt": "2026-12-05T23:19:36.053Z",
+    "generatedAt": "2026-12-06T00:50:27.503Z",
     "downloads": 5391,
-    "periodStart": "2025-12-05",
-    "periodEnd": "2026-12-05"
+    "periodStart": "2025-12-06",
+    "periodEnd": "2026-12-06"
   }
 }
