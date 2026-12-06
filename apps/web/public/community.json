@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T08:50:08.272Z",
-  "totalStars": 6304,
+  "generatedAt": "2026-12-06T17:50:04.747Z",
+  "totalStars": 6312,
   "repoCount": 9,
   "starHistory": [
     {
@@ -149,15 +149,15 @@
     },
     {
       "month": "2026-10",
-      "stars": 5261
+      "stars": 5260
     },
     {
       "month": "2026-11",
-      "stars": 6177
+      "stars": 6175
     },
     {
       "month": "2026-12",
-      "stars": 6304
+      "stars": 6312
     }
   ],
   "starSeries": [
@@ -314,11 +314,11 @@
         },
         {
           "date": "2026-11-30",
-          "stars": 3641
+          "stars": 3640
         },
         {
           "date": "2026-12-06",
-          "stars": 3701
+          "stars": 3707
         }
       ]
     },
@@ -343,7 +343,7 @@
         },
         {
           "date": "2026-12-06",
-          "stars": 1578
+          "stars": 1581
         }
       ]
     },
@@ -396,15 +396,15 @@
         },
         {
           "date": "2026-10-31",
-          "stars": 889
+          "stars": 888
         },
         {
           "date": "2026-11-30",
-          "stars": 920
+          "stars": 919
         },
         {
           "date": "2026-12-06",
-          "stars": 927
+          "stars": 926
         }
       ]
     },
@@ -823,20 +823,20 @@
       ]
     }
   ],
-  "starDelta30d": 815,
+  "starDelta30d": 824,
   "contributors": [
     {
       "login": "houko",
       "avatarUrl": "https://avatars.githubusercontent.com/u/12625278?v=4",
       "url": "https://github.com/houko",
-      "contributions": 27141,
+      "contributions": 27144,
       "repos": 8
     },
     {
       "login": "fanlusky",
       "avatarUrl": "https://avatars.githubusercontent.com/u/69321395?v=4",
       "url": "https://github.com/fanlusky",
-      "contributions": 2055,
+      "contributions": 2056,
       "repos": 7
     },
     {
@@ -885,7 +885,7 @@
       "login": "Neptrue-Lin",
       "avatarUrl": "https://avatars.githubusercontent.com/u/29837162?v=4",
       "url": "https://github.com/Neptrue-Lin",
-      "contributions": 43,
+      "contributions": 44,
       "repos": 1
     },
     {
