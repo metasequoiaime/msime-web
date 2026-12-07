@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T00:10:15.753Z",
-  "totalStars": 6312,
+  "generatedAt": "2026-12-07T08:18:09.861Z",
+  "totalStars": 6323,
   "repoCount": 9,
   "starHistory": [
     {
@@ -157,7 +157,7 @@
     },
     {
       "month": "2026-12",
-      "stars": 6312
+      "stars": 6323
     }
   ],
   "starSeries": [
@@ -318,7 +318,7 @@
         },
         {
           "date": "2026-12-07",
-          "stars": 3707
+          "stars": 3713
         }
       ]
     },
@@ -343,7 +343,7 @@
         },
         {
           "date": "2026-12-07",
-          "stars": 1581
+          "stars": 1586
         }
       ]
     },
@@ -823,13 +823,13 @@
       ]
     }
   ],
-  "starDelta30d": 789,
+  "starDelta30d": 800,
   "contributors": [
     {
       "login": "houko",
       "avatarUrl": "https://avatars.githubusercontent.com/u/12625278?v=4",
       "url": "https://github.com/houko",
-      "contributions": 27147,
+      "contributions": 27151,
       "repos": 8
     },
     {
@@ -843,7 +843,7 @@
       "login": "jsfaint",
       "avatarUrl": "https://avatars.githubusercontent.com/u/571829?v=4",
       "url": "https://github.com/jsfaint",
-      "contributions": 245,
+      "contributions": 246,
       "repos": 4
     },
     {
@@ -868,6 +868,13 @@
       "repos": 2
     },
     {
+      "login": "Neptrue-Lin",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/29837162?v=4",
+      "url": "https://github.com/Neptrue-Lin",
+      "contributions": 45,
+      "repos": 1
+    },
+    {
       "login": "CuartPyaw",
       "avatarUrl": "https://avatars.githubusercontent.com/u/142556778?v=4",
       "url": "https://github.com/CuartPyaw",
@@ -880,13 +887,6 @@
       "url": "https://github.com/metasequoiaime-dev",
       "contributions": 44,
       "repos": 4
-    },
-    {
-      "login": "Neptrue-Lin",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/29837162?v=4",
-      "url": "https://github.com/Neptrue-Lin",
-      "contributions": 44,
-      "repos": 1
     },
     {
       "login": "ouchihao",
