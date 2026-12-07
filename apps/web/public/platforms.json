@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T01:49:30.534Z",
+  "generatedAt": "2026-12-07T01:51:00.068Z",
   "platforms": {
     "windows": {
       "repository": "metasequoiaime/MSIME-Windows",
@@ -15736,6 +15736,12 @@
       "download_count": 0
     },
     {
+      "repository": "metasequoiaime/msime",
+      "id": 843410308,
+      "name": "msime-harmony-0.5.0-unsigned-nightly.47719292388.1.hap",
+      "download_count": 0
+    },
+    {
       "repository": "metasequoiaime/msime-linux",
       "id": 545412939,
       "name": "metasequoia-ime-linux-0.2.0-Linux.rpm",
@@ -16637,19 +16643,19 @@
     }
   ],
   "mirrorDownloadStats": {
-    "total": 42426,
+    "total": 42427,
     "platforms": {
       "android": 6926,
       "harmony": 111,
       "linux": 3047,
       "macos": 1277,
-      "windows": 26589,
+      "windows": 26590,
       "windowsRust": 4476
     },
-    "generatedAt": "2026-12-07T01:49:29.523924Z"
+    "generatedAt": "2026-12-07T01:50:59.337073Z"
   },
   "pgyerDownloadStats": {
-    "generatedAt": "2026-12-07T01:49:29.026Z",
+    "generatedAt": "2026-12-07T01:50:59.004Z",
     "total": 8605,
     "builds": [
       {
@@ -16735,7 +16741,7 @@
     ]
   },
   "npmDownloadStats": {
-    "generatedAt": "2026-12-07T01:49:29.965Z",
+    "generatedAt": "2026-12-07T01:50:59.613Z",
     "downloads": 5476,
     "periodStart": "2025-12-07",
     "periodEnd": "2026-12-07"
