@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T08:16:12.009Z",
-  "totalStars": 6370,
+  "generatedAt": "2026-12-11T01:59:57.273Z",
+  "totalStars": 6378,
   "repoCount": 9,
   "starHistory": [
     {
@@ -141,23 +141,23 @@
     },
     {
       "month": "2026-08",
-      "stars": 815
+      "stars": 814
     },
     {
       "month": "2026-09",
-      "stars": 1696
+      "stars": 1695
     },
     {
       "month": "2026-10",
-      "stars": 5251
+      "stars": 5250
     },
     {
       "month": "2026-11",
-      "stars": 6164
+      "stars": 6163
     },
     {
       "month": "2026-12",
-      "stars": 6370
+      "stars": 6378
     }
   ],
   "starSeries": [
@@ -302,23 +302,23 @@
         },
         {
           "date": "2026-08-31",
-          "stars": 770
+          "stars": 769
         },
         {
           "date": "2026-09-30",
-          "stars": 1527
+          "stars": 1526
         },
         {
           "date": "2026-10-31",
-          "stars": 3215
+          "stars": 3214
         },
         {
           "date": "2026-11-30",
-          "stars": 3633
+          "stars": 3632
         },
         {
-          "date": "2026-12-10",
-          "stars": 3732
+          "date": "2026-12-11",
+          "stars": 3735
         }
       ]
     },
@@ -342,8 +342,8 @@
           "stars": 1517
         },
         {
-          "date": "2026-12-10",
-          "stars": 1614
+          "date": "2026-12-11",
+          "stars": 1619
         }
       ]
     },
@@ -403,7 +403,7 @@
           "stars": 919
         },
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "stars": 926
         }
       ]
@@ -468,7 +468,7 @@
           "stars": 65
         },
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "stars": 65
         }
       ]
@@ -629,7 +629,7 @@
           "stars": 13
         },
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "stars": 15
         }
       ]
@@ -650,7 +650,7 @@
           "stars": 6
         },
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "stars": 7
         }
       ]
@@ -695,7 +695,7 @@
           "stars": 6
         },
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "stars": 6
         }
       ]
@@ -800,7 +800,7 @@
           "stars": 3
         },
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "stars": 3
         }
       ]
@@ -817,19 +817,19 @@
           "stars": 2
         },
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "stars": 2
         }
       ]
     }
   ],
-  "starDelta30d": 773,
+  "starDelta30d": 754,
   "contributors": [
     {
       "login": "houko",
       "avatarUrl": "https://avatars.githubusercontent.com/u/12625278?v=4",
       "url": "https://github.com/houko",
-      "contributions": 27173,
+      "contributions": 27178,
       "repos": 8
     },
     {
@@ -843,7 +843,7 @@
       "login": "jsfaint",
       "avatarUrl": "https://avatars.githubusercontent.com/u/571829?v=4",
       "url": "https://github.com/jsfaint",
-      "contributions": 246,
+      "contributions": 247,
       "repos": 4
     },
     {
