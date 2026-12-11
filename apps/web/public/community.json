@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T01:59:57.273Z",
-  "totalStars": 6378,
+  "generatedAt": "2026-12-11T18:04:30.308Z",
+  "totalStars": 6399,
   "repoCount": 9,
   "starHistory": [
     {
@@ -149,15 +149,15 @@
     },
     {
       "month": "2026-10",
-      "stars": 5250
+      "stars": 5249
     },
     {
       "month": "2026-11",
-      "stars": 6163
+      "stars": 6161
     },
     {
       "month": "2026-12",
-      "stars": 6378
+      "stars": 6399
     }
   ],
   "starSeries": [
@@ -310,15 +310,15 @@
         },
         {
           "date": "2026-10-31",
-          "stars": 3214
+          "stars": 3213
         },
         {
           "date": "2026-11-30",
-          "stars": 3632
+          "stars": 3630
         },
         {
           "date": "2026-12-11",
-          "stars": 3735
+          "stars": 3743
         }
       ]
     },
@@ -343,7 +343,7 @@
         },
         {
           "date": "2026-12-11",
-          "stars": 1619
+          "stars": 1627
         }
       ]
     },
@@ -404,7 +404,7 @@
         },
         {
           "date": "2026-12-11",
-          "stars": 926
+          "stars": 930
         }
       ]
     },
@@ -801,7 +801,7 @@
         },
         {
           "date": "2026-12-11",
-          "stars": 3
+          "stars": 4
         }
       ]
     },
@@ -823,20 +823,20 @@
       ]
     }
   ],
-  "starDelta30d": 754,
+  "starDelta30d": 776,
   "contributors": [
     {
       "login": "houko",
       "avatarUrl": "https://avatars.githubusercontent.com/u/12625278?v=4",
       "url": "https://github.com/houko",
-      "contributions": 27178,
+      "contributions": 27183,
       "repos": 8
     },
     {
       "login": "fanlusky",
       "avatarUrl": "https://avatars.githubusercontent.com/u/69321395?v=4",
       "url": "https://github.com/fanlusky",
-      "contributions": 2058,
+      "contributions": 2060,
       "repos": 7
     },
     {
