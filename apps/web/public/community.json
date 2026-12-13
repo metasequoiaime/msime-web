@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T01:34:30.398Z",
-  "totalStars": 6419,
+  "generatedAt": "2026-12-13T15:01:25.557Z",
+  "totalStars": 6427,
   "repoCount": 9,
   "starHistory": [
     {
@@ -145,19 +145,19 @@
     },
     {
       "month": "2026-09",
-      "stars": 1695
+      "stars": 1694
     },
     {
       "month": "2026-10",
-      "stars": 5249
+      "stars": 5243
     },
     {
       "month": "2026-11",
-      "stars": 6161
+      "stars": 6154
     },
     {
       "month": "2026-12",
-      "stars": 6419
+      "stars": 6427
     }
   ],
   "starSeries": [
@@ -310,15 +310,15 @@
         },
         {
           "date": "2026-10-31",
-          "stars": 3213
+          "stars": 3210
         },
         {
           "date": "2026-11-30",
-          "stars": 3630
+          "stars": 3627
         },
         {
           "date": "2026-12-13",
-          "stars": 3750
+          "stars": 3753
         }
       ]
     },
@@ -335,15 +335,15 @@
         },
         {
           "date": "2026-10-31",
-          "stars": 1059
+          "stars": 1058
         },
         {
           "date": "2026-11-30",
-          "stars": 1517
+          "stars": 1515
         },
         {
           "date": "2026-12-13",
-          "stars": 1637
+          "stars": 1643
         }
       ]
     },
@@ -392,19 +392,19 @@
         },
         {
           "date": "2026-09-30",
-          "stars": 27
+          "stars": 26
         },
         {
           "date": "2026-10-31",
-          "stars": 888
+          "stars": 886
         },
         {
           "date": "2026-11-30",
-          "stars": 919
+          "stars": 917
         },
         {
           "date": "2026-12-13",
-          "stars": 933
+          "stars": 932
         }
       ]
     },
@@ -823,13 +823,13 @@
       ]
     }
   ],
-  "starDelta30d": 753,
+  "starDelta30d": 767,
   "contributors": [
     {
       "login": "houko",
       "avatarUrl": "https://avatars.githubusercontent.com/u/12625278?v=4",
       "url": "https://github.com/houko",
-      "contributions": 27190,
+      "contributions": 27195,
       "repos": 8
     },
     {
@@ -843,7 +843,7 @@
       "login": "jsfaint",
       "avatarUrl": "https://avatars.githubusercontent.com/u/571829?v=4",
       "url": "https://github.com/jsfaint",
-      "contributions": 247,
+      "contributions": 248,
       "repos": 4
     },
     {
@@ -889,6 +889,13 @@
       "repos": 4
     },
     {
+      "login": "luojiyin1987",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6524977?v=4",
+      "url": "https://github.com/luojiyin1987",
+      "contributions": 31,
+      "repos": 3
+    },
+    {
       "login": "ouchihao",
       "avatarUrl": "https://avatars.githubusercontent.com/u/108930485?v=4",
       "url": "https://github.com/ouchihao",
@@ -901,13 +908,6 @@
       "url": "https://github.com/yangkx1024",
       "contributions": 31,
       "repos": 1
-    },
-    {
-      "login": "luojiyin1987",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6524977?v=4",
-      "url": "https://github.com/luojiyin1987",
-      "contributions": 30,
-      "repos": 3
     }
   ]
 }
