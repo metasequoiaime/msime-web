@@ -14,6 +14,6 @@
     "test:seo:live": "pnpm --filter @msime-web/site test:seo:live"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.4"
+    "@biomejs/biome": "^2.6.9"
   }
 }

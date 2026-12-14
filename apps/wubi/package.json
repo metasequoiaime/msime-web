@@ -11,18 +11,18 @@
     "test:seo": "node --experimental-strip-types --test scripts/seo-output.test.mjs"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "^4.3.3",
-    "@types/react": "^19.3.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.1.2",
-    "linkedom": "^0.18.14",
-    "tailwindcss": "^4.3.3",
-    "turndown": "^7.2.4",
+    "@vitejs/plugin-react": "^6.3.0",
+    "linkedom": "^0.18.15",
+    "tailwindcss": "^4.3.5",
+    "turndown": "^7.2.5",
     "typescript": "~7.0.2",
-    "vite": "^8.3.5"
+    "vite": "^8.4.0"
   },
   "dependencies": {
-    "@tanstack/react-query": "^5.105.0",
+    "@tanstack/react-query": "^5.108.4",
     "@tanstack/react-router": "^1.170.46",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
