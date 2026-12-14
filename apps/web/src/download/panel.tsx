@@ -63,11 +63,11 @@ const MIRROR_ACTION =
 
 /** 选择卡显示该入口自己的版本，专用 Windows 包尚未公开发布时明确标记。 */
 const tileStatus = (entry: DownloadEntry) => {
+  if (entry.distribution === "appgallery") return "AppTest";
   if (entry.publishedVersion) return `v${entry.publishedVersion}`;
   if (entry.windowsVariant === "win7") return "暂未发布";
   if (entry.distribution === "testflight") return "TestFlight";
   if (entry.distribution === "pgyer") return "测试版";
-  if (entry.distribution === "appgallery") return "AppTest";
   if (entry.distribution === "source") return "开发中";
   if (entry.distribution === "sdk") return "npm";
   return "查看发布页";
@@ -370,11 +370,14 @@ function PlatformAction({ entry }: { entry: DownloadEntry }) {
           <div className="grid w-full min-w-0 justify-items-start gap-3 sm:w-auto">
             <p className="m-0 text-[15px] font-semibold text-ink">{t("用华为手机扫码加入测试，或点击下方链接。")}</p>
             <a className={PRIMARY_ACTION} href={entry.href} target="_blank" rel="noreferrer">
-              {t(`通过 AppTest 安装 HarmonyOS 版${entry.publishedVersion ? ` v${entry.publishedVersion}` : ""}`)}
+              {t("打开 AppTest 测试邀请")}
               <ExternalIcon />
             </a>
             {hint}
-            {entry.publishedVersion && <p className="m-0 text-sm leading-[1.8] text-muted">{t("显示最新公开发布版本；可安装版本以 AppTest 为准。")}</p>}
+            <p className="m-0 text-sm leading-[1.8] text-muted">
+              {entry.publishedVersion && `${t("GitHub 发布版")} v${entry.publishedVersion} · `}
+              {t("可安装版本以 AppTest 为准。")}
+            </p>
           </div>
         </div>
         {/* AppTest 只放行已登记的华为账号，没登记时扫码或输入邀请码都加不进测试。 */}
