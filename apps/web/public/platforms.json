@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T09:51:02.754Z",
+  "generatedAt": "2026-12-16T09:53:24.097Z",
   "platforms": {
     "windows": {
       "repository": "metasequoiaime/MSIME-Windows",
@@ -603,9 +603,9 @@
     ]
   },
   "downloadStats": {
-    "total": 118149,
+    "total": 118152,
     "platforms": {
-      "windows": 60266,
+      "windows": 60269,
       "windowsRust": 5344,
       "windows7": 1089,
       "macos": 9620,
@@ -18409,7 +18409,7 @@
       "repository": "metasequoiaime/msime-windows",
       "id": 827387963,
       "name": "MetasequoiaIME_Setup_v0.15.0.exe",
-      "download_count": 5307
+      "download_count": 5310
     },
     {
       "repository": "metasequoiaime/msime-windows",
@@ -18443,19 +18443,19 @@
     }
   ],
   "mirrorDownloadStats": {
-    "total": 47662,
+    "total": 47663,
     "platforms": {
       "android": 7698,
       "harmony": 115,
       "linux": 3448,
       "macos": 1277,
-      "windows": 30092,
+      "windows": 30093,
       "windowsRust": 5032
     },
-    "generatedAt": "2026-12-16T09:51:01.415564Z"
+    "generatedAt": "2026-12-16T09:53:23.448185Z"
   },
   "pgyerDownloadStats": {
-    "generatedAt": "2026-12-16T09:51:01.055Z",
+    "generatedAt": "2026-12-16T09:53:22.975Z",
     "total": 9135,
     "builds": [
       {
@@ -18541,7 +18541,7 @@
     ]
   },
   "npmDownloadStats": {
-    "generatedAt": "2026-12-16T09:51:02.034Z",
+    "generatedAt": "2026-12-16T09:53:23.736Z",
     "downloads": 6024,
     "periodStart": "2025-12-16",
     "periodEnd": "2026-12-16"
