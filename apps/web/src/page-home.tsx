@@ -84,6 +84,70 @@ const ENGINE_WAYS: readonly { id: string; mark: ReactNode; title: string; desc: 
   },
 ];
 
+/** Projects the Windows edition learnt from or ported code out of; the sources are MSIME-Windows' README「参考」and the engine comments that name them. */
+const THANKS: readonly { name: string; source: string; desc: string; href: string }[] = [
+  {
+    name: "微软 TSF 输入法示例",
+    source: "microsoft/Windows-classic-samples",
+    desc: "SampleIME 是 Windows 版 TSF 框架的起点。",
+    href: "https://github.com/microsoft/Windows-classic-samples/tree/main/Samples/IME/cpp/SampleIME",
+  },
+  {
+    name: "小狼毫",
+    source: "rime/weasel",
+    desc: "Rime 的 Windows 前端，TSF 接入与候选窗的重要参考。",
+    href: "https://github.com/rime/weasel",
+  },
+  {
+    name: "PIME",
+    source: "EasyIME/PIME",
+    desc: "把 TSF 前端和输入法逻辑分进不同进程的做法。",
+    href: "https://github.com/EasyIME/PIME",
+  },
+  {
+    name: "清风输入法",
+    source: "huanfeng/WindInput",
+    desc: "同为 Windows 开源输入法，提供了不少实现参考。",
+    href: "https://github.com/huanfeng/WindInput",
+  },
+  {
+    name: "影子输入法",
+    source: "Gental-King/-",
+    desc: "可定制、讲究效率的输入法，交互设计上的参考。",
+    href: "https://github.com/Gental-King/-",
+  },
+  {
+    name: "万象拼音",
+    source: "amzxyz/rime-wanxiang",
+    desc: "基础词库基于万象词库构建；直接辅助码、符号分组码和 .gram 语法模型的打分参数也来自这里。",
+    href: "https://github.com/amzxyz/rime-wanxiang",
+  },
+  {
+    name: "雾凇拼音",
+    source: "iDvel/rime-ice",
+    desc: "基础词库补进了雾凇有而万象没有的词，英文词表也来自雾凇。",
+    href: "https://github.com/iDvel/rime-ice",
+  },
+  {
+    name: "哈利路亚输入法",
+    source: "dongyuwei/hallelujahIM",
+    desc: "英文候选模式的拼写召回策略，以及候选下方显示的音标。",
+    href: "https://github.com/dongyuwei/hallelujahIM",
+  },
+  {
+    name: "librime-octagram",
+    source: "lotem/librime-octagram",
+    desc: "八股文语法模型的格式与查询语义。",
+    href: "https://github.com/lotem/librime-octagram",
+  },
+  {
+    name: "谷歌拼音输入法",
+    source: "AOSP PinyinIME",
+    desc: "早期拼音引擎和基础词库的来源。",
+    href: "https://android.googlesource.com/platform/packages/inputmethods/PinyinIME/",
+  },
+];
+
 export function HomePage() {
   const { t } = useLocale();
   const downloadStats = useHomeDownloadStats();
@@ -255,6 +319,33 @@ export function HomePage() {
       </Container>
 
       <CommunitySection />
+
+      <Container as="section" width="page" className={SECTION_SPACING}>
+        <div data-reveal>
+          <SectionHeading
+            id="home-thanks"
+            eyebrow={t("致谢")}
+            title={t("站在这些开源项目的肩膀上")}
+            lead={t("水杉输入法 Windows 版从这些项目里学到了很多，部分代码与参数也移植自它们。感谢每一位作者和贡献者。")}
+          />
+        </div>
+        <ul className="m-0 mt-[clamp(32px,4vw,48px)] grid list-none grid-cols-1 gap-3 p-0 sm:grid-cols-2 xl:grid-cols-5" data-reveal-stagger>
+          {THANKS.map((project) => (
+            <li key={project.href} className="min-w-0" data-reveal>
+              <a
+                className="flex h-full min-w-0 flex-col rounded-tile bg-panel-2 p-5 text-ink no-underline shadow-hair transition-colors hover:bg-accent-soft hover:text-ink"
+                href={project.href}
+                target="_blank"
+                rel="noreferrer"
+              >
+                <span className="text-[17px] font-bold">{t(project.name)}</span>
+                <span className="mt-1 truncate font-code text-[12.5px] text-muted">{project.source}</span>
+                <span className="mt-3 text-[14.5px] leading-[1.8] text-body">{t(project.desc)}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </Container>
 
       <Container as="section" width="page" className={cx(SECTION_SPACING, "text-center")}>
         <div data-reveal>
