@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T23:50:10.124Z",
+  "generatedAt": "2026-12-17T23:51:40.479Z",
   "platforms": {
     "windows": {
       "repository": "metasequoiaime/MSIME-Windows",
@@ -18040,6 +18040,42 @@
       "download_count": 0
     },
     {
+      "repository": "metasequoiaime/msime",
+      "id": 898436361,
+      "name": "MetasequoiaIME-Vietnamese_Setup_v0.7.0-nightly.50166057431.1.exe",
+      "download_count": 0
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 898436362,
+      "name": "MetasequoiaIME-Full_Setup_v0.7.0-nightly.50166057431.1.exe",
+      "download_count": 0
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 898436363,
+      "name": "MetasequoiaIME-Pinyin_Setup_v0.7.0-nightly.50166057431.1.exe",
+      "download_count": 0
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 898436364,
+      "name": "MetasequoiaIME-Japanese_Setup_v0.7.0-nightly.50166057431.1.exe",
+      "download_count": 0
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 898436366,
+      "name": "MetasequoiaIME-Tibetan_Setup_v0.7.0-nightly.50166057431.1.exe",
+      "download_count": 0
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 898436881,
+      "name": "MetasequoiaIME-Wubi_Setup_v0.7.0-nightly.50166057431.1.exe",
+      "download_count": 0
+    },
+    {
       "repository": "metasequoiaime/msime-linux",
       "id": 545412939,
       "name": "metasequoia-ime-linux-0.2.0-Linux.rpm",
@@ -18980,10 +19016,10 @@
       "windows": 30582,
       "windowsRust": 5105
     },
-    "generatedAt": "2026-12-17T23:50:08.107406Z"
+    "generatedAt": "2026-12-17T23:51:39.628378Z"
   },
   "pgyerDownloadStats": {
-    "generatedAt": "2026-12-17T23:50:07.766Z",
+    "generatedAt": "2026-12-17T23:51:39.065Z",
     "total": 9258,
     "builds": [
       {
@@ -19069,7 +19105,7 @@
     ]
   },
   "npmDownloadStats": {
-    "generatedAt": "2026-12-17T23:50:09.493Z",
+    "generatedAt": "2026-12-17T23:51:39.941Z",
     "downloads": 6128,
     "periodStart": "2025-12-17",
     "periodEnd": "2026-12-17"
