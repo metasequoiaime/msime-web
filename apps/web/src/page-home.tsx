@@ -129,6 +129,12 @@ const THANKS: readonly { name: string; source: string; desc: string; href: strin
     href: "https://github.com/iDvel/rime-ice",
   },
   {
+    name: "Fcitx 5 与 libime",
+    source: "fcitx/libime",
+    desc: "整句打分的三元语言模型和 KenLM 查询代码都来自 libime，词库也能直接导入 libime 格式。",
+    href: "https://github.com/fcitx/libime",
+  },
+  {
     name: "哈利路亚输入法",
     source: "dongyuwei/hallelujahIM",
     desc: "英文候选模式的拼写召回策略，以及候选下方显示的音标。",
@@ -329,7 +335,7 @@ export function HomePage() {
             lead={t("水杉输入法 Windows 版从这些项目里学到了很多，部分代码与参数也移植自它们。感谢每一位作者和贡献者。")}
           />
         </div>
-        <ul className="m-0 mt-[clamp(32px,4vw,48px)] grid list-none grid-cols-1 gap-3 p-0 sm:grid-cols-2 xl:grid-cols-5" data-reveal-stagger>
+        <ul className="m-0 mt-[clamp(32px,4vw,48px)] grid list-none grid-cols-1 gap-3 p-0 sm:grid-cols-2 xl:grid-cols-4" data-reveal-stagger>
           {THANKS.map((project) => (
             <li key={project.href} className="min-w-0" data-reveal>
               <a
