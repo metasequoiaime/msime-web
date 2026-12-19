@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T22:19:49.874Z",
+  "generatedAt": "2026-12-19T23:12:19.467Z",
   "platforms": {
     "windows": {
       "repository": "metasequoiaime/MSIME-Windows",
@@ -603,14 +603,14 @@
     ]
   },
   "downloadStats": {
-    "total": 122954,
+    "total": 122958,
     "platforms": {
-      "windows": 61142,
+      "windows": 61143,
       "windowsRust": 5919,
       "windows7": 1236,
       "macos": 10170,
       "linux": 27722,
-      "android": 15006,
+      "android": 15009,
       "harmony": 1759
     }
   },
@@ -18367,7 +18367,7 @@
       "repository": "metasequoiaime/msime",
       "id": 902948643,
       "name": "msime-android-pinyin.apk",
-      "download_count": 56
+      "download_count": 57
     },
     {
       "repository": "metasequoiaime/msime",
@@ -18397,7 +18397,7 @@
       "repository": "metasequoiaime/msime",
       "id": 902949011,
       "name": "msime-android.apk",
-      "download_count": 189
+      "download_count": 191
     },
     {
       "repository": "metasequoiaime/msime",
@@ -19477,7 +19477,7 @@
       "repository": "metasequoiaime/msime-windows",
       "id": 827387963,
       "name": "MetasequoiaIME_Setup_v0.15.0.exe",
-      "download_count": 6098
+      "download_count": 6099
     },
     {
       "repository": "metasequoiaime/msime-windows",
@@ -19523,19 +19523,19 @@
     }
   ],
   "mirrorDownloadStats": {
-    "total": 50045,
+    "total": 50047,
     "platforms": {
-      "android": 8186,
+      "android": 8187,
       "harmony": 119,
       "linux": 3735,
       "macos": 1277,
       "windows": 31243,
-      "windowsRust": 5485
+      "windowsRust": 5486
     },
-    "generatedAt": "2026-12-19T22:19:47.175711Z"
+    "generatedAt": "2026-12-19T23:12:15.860903Z"
   },
   "pgyerDownloadStats": {
-    "generatedAt": "2026-12-19T22:19:46.718Z",
+    "generatedAt": "2026-12-19T23:12:15.315Z",
     "total": 9377,
     "builds": [
       {
@@ -19625,7 +19625,7 @@
     ]
   },
   "npmDownloadStats": {
-    "generatedAt": "2026-12-19T22:19:49.441Z",
+    "generatedAt": "2026-12-19T23:12:19.103Z",
     "downloads": 6301,
     "periodStart": "2025-12-19",
     "periodEnd": "2026-12-19"
