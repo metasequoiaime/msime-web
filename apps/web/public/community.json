@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-23T07:50:31.984Z",
-  "totalStars": 6541,
-  "repoCount": 12,
+  "generatedAt": "2026-12-23T15:46:00.036Z",
+  "totalStars": 6543,
+  "repoCount": 13,
   "starHistory": [
     {
       "month": "2023-10",
@@ -145,19 +145,19 @@
     },
     {
       "month": "2026-09",
-      "stars": 1688
+      "stars": 1687
     },
     {
       "month": "2026-10",
-      "stars": 5230
+      "stars": 5228
     },
     {
       "month": "2026-11",
-      "stars": 6132
+      "stars": 6129
     },
     {
       "month": "2026-12",
-      "stars": 6541
+      "stars": 6543
     }
   ],
   "starSeries": [
@@ -306,19 +306,19 @@
         },
         {
           "date": "2026-09-30",
-          "stars": 1521
+          "stars": 1520
         },
         {
           "date": "2026-10-31",
-          "stars": 3204
+          "stars": 3203
         },
         {
           "date": "2026-11-30",
-          "stars": 3619
+          "stars": 3618
         },
         {
           "date": "2026-12-23",
-          "stars": 3815
+          "stars": 3817
         }
       ]
     },
@@ -339,11 +339,11 @@
         },
         {
           "date": "2026-11-30",
-          "stars": 1504
+          "stars": 1503
         },
         {
           "date": "2026-12-23",
-          "stars": 1692
+          "stars": 1693
         }
       ]
     },
@@ -396,15 +396,15 @@
         },
         {
           "date": "2026-10-31",
-          "stars": 884
+          "stars": 883
         },
         {
           "date": "2026-11-30",
-          "stars": 914
+          "stars": 913
         },
         {
           "date": "2026-12-23",
-          "stars": 932
+          "stars": 931
         }
       ]
     },
@@ -823,27 +823,27 @@
       ]
     }
   ],
-  "starDelta30d": 565,
+  "starDelta30d": 570,
   "contributors": [
     {
       "login": "houko",
       "avatarUrl": "https://avatars.githubusercontent.com/u/12625278?v=4",
       "url": "https://github.com/houko",
-      "contributions": 27527,
+      "contributions": 27540,
       "repos": 8
     },
     {
       "login": "fanlusky",
       "avatarUrl": "https://avatars.githubusercontent.com/u/69321395?v=4",
       "url": "https://github.com/fanlusky",
-      "contributions": 2217,
-      "repos": 10
+      "contributions": 2222,
+      "repos": 11
     },
     {
       "login": "jsfaint",
       "avatarUrl": "https://avatars.githubusercontent.com/u/571829?v=4",
       "url": "https://github.com/jsfaint",
-      "contributions": 249,
+      "contributions": 250,
       "repos": 4
     },
     {
