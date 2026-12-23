@@ -1,8 +1,8 @@
 {
-  "version": "0.15.0",
-  "releaseUrl": "https://github.com/metasequoiaime/MSIME-Windows/releases/tag/v0.15.0",
-  "installerName": "MetasequoiaIME_Setup_v0.15.0.exe",
-  "installerUrl": "https://github.com/metasequoiaime/MSIME-Windows/releases/download/v0.15.0/MetasequoiaIME_Setup_v0.15.0.exe",
-  "installerSha256": "f1a8fcc1d33dbb708fd161ed52040b3d45ae52582ce6bc540a4defa3cecfea0a",
+  "version": "0.16.0",
+  "releaseUrl": "https://github.com/metasequoiaime/MSIME-Windows/releases/tag/v0.16.0",
+  "installerName": "MetasequoiaIME_Setup_v0.16.0.exe",
+  "installerUrl": "https://github.com/metasequoiaime/MSIME-Windows/releases/download/v0.16.0/MetasequoiaIME_Setup_v0.16.0.exe",
+  "installerSha256": "9927b5b7580315ad54bd3eae261ae70790641a28a0943ded2fe2603944f71f87",
   "signed": true
 }
