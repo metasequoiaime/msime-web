@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T00:46:06.672Z",
+  "generatedAt": "2026-12-23T00:47:36.027Z",
   "platforms": {
     "windows": {
       "repository": "metasequoiaime/MSIME-Windows",
@@ -19528,6 +19528,48 @@
       "download_count": 0
     },
     {
+      "repository": "metasequoiaime/msime",
+      "id": 924853282,
+      "name": "msime-harmony-0.5.0-nightly.51190093284.1.hap",
+      "download_count": 0
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 924854015,
+      "name": "MetasequoiaIME-Pinyin_Setup_v0.8.0-nightly.51190093284.1.exe",
+      "download_count": 0
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 924854016,
+      "name": "MetasequoiaIME-Tibetan_Setup_v0.8.0-nightly.51190093284.1.exe",
+      "download_count": 0
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 924854018,
+      "name": "MetasequoiaIME-Vietnamese_Setup_v0.8.0-nightly.51190093284.1.exe",
+      "download_count": 0
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 924854019,
+      "name": "MetasequoiaIME-Japanese_Setup_v0.8.0-nightly.51190093284.1.exe",
+      "download_count": 0
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 924854021,
+      "name": "MetasequoiaIME-Full_Setup_v0.8.0-nightly.51190093284.1.exe",
+      "download_count": 0
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 924854613,
+      "name": "MetasequoiaIME-Wubi_Setup_v0.8.0-nightly.51190093284.1.exe",
+      "download_count": 0
+    },
+    {
       "repository": "metasequoiaime/msime-linux",
       "id": 545412939,
       "name": "metasequoia-ime-linux-0.2.0-Linux.rpm",
@@ -20471,19 +20513,19 @@
     }
   ],
   "mirrorDownloadStats": {
-    "total": 51759,
+    "total": 51761,
     "platforms": {
       "android": 8505,
       "harmony": 121,
       "linux": 3859,
       "macos": 1277,
-      "windows": 32262,
+      "windows": 32264,
       "windowsRust": 5735
     },
-    "generatedAt": "2026-12-23T00:46:05.679222Z"
+    "generatedAt": "2026-12-23T00:47:35.046653Z"
   },
   "pgyerDownloadStats": {
-    "generatedAt": "2026-12-23T00:46:05.300Z",
+    "generatedAt": "2026-12-23T00:47:34.524Z",
     "total": 9535,
     "builds": [
       {
@@ -20573,7 +20615,7 @@
     ]
   },
   "npmDownloadStats": {
-    "generatedAt": "2026-12-23T00:46:06.092Z",
+    "generatedAt": "2026-12-23T00:47:35.396Z",
     "downloads": 6451,
     "periodStart": "2025-12-23",
     "periodEnd": "2026-12-23"
