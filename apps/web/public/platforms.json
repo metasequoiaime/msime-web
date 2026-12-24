@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T02:43:15.350Z",
+  "generatedAt": "2026-12-24T02:54:22.642Z",
   "platforms": {
     "windows": {
       "repository": "metasequoiaime/MSIME-Windows",
@@ -603,14 +603,14 @@
     ]
   },
   "downloadStats": {
-    "total": 127956,
+    "total": 127991,
     "platforms": {
-      "windows": 63006,
-      "windowsRust": 6340,
+      "windows": 63017,
+      "windowsRust": 6345,
       "windows7": 1325,
-      "macos": 10512,
-      "linux": 29194,
-      "android": 15681,
+      "macos": 10517,
+      "linux": 29197,
+      "android": 15692,
       "harmony": 1898
     }
   },
@@ -18115,7 +18115,7 @@
       "repository": "metasequoiaime/msime",
       "id": 899679486,
       "name": "MetasequoiaIME-Full_Setup_v0.8.0.exe",
-      "download_count": 736
+      "download_count": 737
     },
     {
       "repository": "metasequoiaime/msime",
@@ -18193,7 +18193,7 @@
       "repository": "metasequoiaime/msime",
       "id": 899920661,
       "name": "msime-linux_0.19.0_amd64.deb",
-      "download_count": 275
+      "download_count": 277
     },
     {
       "repository": "metasequoiaime/msime",
@@ -19651,7 +19651,7 @@
       "repository": "metasequoiaime/msime",
       "id": 931290596,
       "name": "msime-linux_0.20.0_amd64.deb",
-      "download_count": 5
+      "download_count": 6
     },
     {
       "repository": "metasequoiaime/msime",
@@ -20029,7 +20029,7 @@
       "repository": "metasequoiaime/msime",
       "id": 931589620,
       "name": "msime-macos-tibetan-0.63.0-universal.pkg",
-      "download_count": 3
+      "download_count": 4
     },
     {
       "repository": "metasequoiaime/msime",
@@ -20041,7 +20041,7 @@
       "repository": "metasequoiaime/msime",
       "id": 931589624,
       "name": "msime-macos-0.63.0-universal.pkg",
-      "download_count": 4
+      "download_count": 8
     },
     {
       "repository": "metasequoiaime/msime",
@@ -20077,13 +20077,13 @@
       "repository": "metasequoiaime/msime",
       "id": 931749016,
       "name": "MetasequoiaIME-Full_Setup_v0.9.0.exe",
-      "download_count": 24
+      "download_count": 28
     },
     {
       "repository": "metasequoiaime/msime",
       "id": 931900186,
       "name": "msime-android-wubi.apk",
-      "download_count": 0
+      "download_count": 3
     },
     {
       "repository": "metasequoiaime/msime",
@@ -20095,7 +20095,7 @@
       "repository": "metasequoiaime/msime",
       "id": 931900191,
       "name": "msime-android-pinyin.apk",
-      "download_count": 0
+      "download_count": 3
     },
     {
       "repository": "metasequoiaime/msime",
@@ -20119,7 +20119,7 @@
       "repository": "metasequoiaime/msime",
       "id": 931900635,
       "name": "msime-android.apk",
-      "download_count": 0
+      "download_count": 5
     },
     {
       "repository": "metasequoiaime/msime-linux",
@@ -21067,7 +21067,7 @@
       "repository": "metasequoiaime/msime-windows",
       "id": 927287987,
       "name": "MetasequoiaIME_Setup_v0.16.0.exe",
-      "download_count": 1053
+      "download_count": 1064
     },
     {
       "repository": "metasequoiaime/msime-windows",
@@ -21077,19 +21077,19 @@
     }
   ],
   "mirrorDownloadStats": {
-    "total": 52589,
+    "total": 52603,
     "platforms": {
-      "android": 8601,
+      "android": 8605,
       "harmony": 124,
       "linux": 3961,
       "macos": 1277,
-      "windows": 32783,
-      "windowsRust": 5843
+      "windows": 32790,
+      "windowsRust": 5846
     },
-    "generatedAt": "2026-12-24T02:43:14.455308Z"
+    "generatedAt": "2026-12-24T02:54:21.764554Z"
   },
   "pgyerDownloadStats": {
-    "generatedAt": "2026-12-24T02:43:13.881Z",
+    "generatedAt": "2026-12-24T02:54:21.607Z",
     "total": 9588,
     "builds": [
       {
@@ -21179,7 +21179,7 @@
     ]
   },
   "npmDownloadStats": {
-    "generatedAt": "2026-12-24T02:43:14.936Z",
+    "generatedAt": "2026-12-24T02:54:22.184Z",
     "downloads": 6515,
     "periodStart": "2025-12-24",
     "periodEnd": "2026-12-24"
