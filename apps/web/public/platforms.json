@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T02:33:55.095Z",
+  "generatedAt": "2026-12-24T02:43:15.350Z",
   "platforms": {
     "windows": {
       "repository": "metasequoiaime/MSIME-Windows",
@@ -484,9 +484,9 @@
     },
     "android": {
       "repository": "metasequoiaime/msime",
-      "version": "0.10.0",
-      "releaseUrl": "https://github.com/metasequoiaime/msime/releases/tag/android-v0.10.0",
-      "publishedAt": "2026-12-18T20:47:56Z",
+      "version": "0.11.0",
+      "releaseUrl": "https://github.com/metasequoiaime/msime/releases/tag/android-v0.11.0",
+      "publishedAt": "2026-12-24T02:42:48Z",
       "prerelease": false,
       "signed": null,
       "downloads": [
@@ -494,55 +494,55 @@
           "label": "完整版 · apk",
           "arch": "arm64",
           "name": "msime-android.apk",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/android-v0.10.0/msime-android.apk",
-          "size": 125572604,
-          "sha256": "bbd8f009179c2e74c68e22de7c022e25119f926a04bc9e20c0bba65df9476b31",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/android-v0.10.0/msime-android.apk"
+          "url": "https://github.com/metasequoiaime/msime/releases/download/android-v0.11.0/msime-android.apk",
+          "size": 125732348,
+          "sha256": "72548ed4ec8a9a6d080eb7511b17c43f44fb0c06016ba40baf6681838d8bdd5b",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/android-v0.11.0/msime-android.apk"
         },
         {
           "label": "水杉拼音 · apk",
           "arch": "arm64",
           "name": "msime-android-pinyin.apk",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/android-v0.10.0/msime-android-pinyin.apk",
-          "size": 125572604,
-          "sha256": "4938b67611069d1ae6b0e992294fa6f5778bca844297e0c2ed9ee5533f6e585e",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/android-v0.10.0/msime-android-pinyin.apk"
+          "url": "https://github.com/metasequoiaime/msime/releases/download/android-v0.11.0/msime-android-pinyin.apk",
+          "size": 125732348,
+          "sha256": "ff1810c0e0bfa9709c62bdef34f5f4a519337a4e133409e61392b80cc9033ceb",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/android-v0.11.0/msime-android-pinyin.apk"
         },
         {
           "label": "水杉五笔 · apk",
           "arch": "arm64",
           "name": "msime-android-wubi.apk",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/android-v0.10.0/msime-android-wubi.apk",
-          "size": 219740348,
-          "sha256": "b6c620f6ec539e8d01a8f9f103b35b2741dd9c29b1ae5a136c5b3dc997228a3a",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/android-v0.10.0/msime-android-wubi.apk"
+          "url": "https://github.com/metasequoiaime/msime/releases/download/android-v0.11.0/msime-android-wubi.apk",
+          "size": 219887804,
+          "sha256": "f67e7d040ec79aa2c7a1ad49d76f59d3f41e6d46c92409f4d5e1ce505cb933d7",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/android-v0.11.0/msime-android-wubi.apk"
         },
         {
           "label": "水杉日语 · apk",
           "arch": "arm64",
           "name": "msime-android-japanese.apk",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/android-v0.10.0/msime-android-japanese.apk",
-          "size": 114525790,
-          "sha256": "4c1915e0c2d2146608c21b7bc174485ffa639724631050f0b1d3b82521554077",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/android-v0.10.0/msime-android-japanese.apk"
+          "url": "https://github.com/metasequoiaime/msime/releases/download/android-v0.11.0/msime-android-japanese.apk",
+          "size": 114673246,
+          "sha256": "a4e483d2f0a12028aab0c65cbd845677f0ea836464d411a58b13fd453e19b4a3",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/android-v0.11.0/msime-android-japanese.apk"
         },
         {
           "label": "水杉越南语 · apk",
           "arch": "arm64",
           "name": "msime-android-vietnamese.apk",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/android-v0.10.0/msime-android-vietnamese.apk",
-          "size": 94672210,
-          "sha256": "c0dcd8eb8d2d9d0e1ace50dd109ff8b9823830e3a4bc1b45bc5ebec94f5eb9a6",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/android-v0.10.0/msime-android-vietnamese.apk"
+          "url": "https://github.com/metasequoiaime/msime/releases/download/android-v0.11.0/msime-android-vietnamese.apk",
+          "size": 94819666,
+          "sha256": "fd5ffdc4e4f3b026852f309c9cec2de998acb77179c29763b6c626e69799dccd",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/android-v0.11.0/msime-android-vietnamese.apk"
         },
         {
           "label": "水杉藏文 · apk",
           "arch": "arm64",
           "name": "msime-android-tibetan.apk",
-          "url": "https://github.com/metasequoiaime/msime/releases/download/android-v0.10.0/msime-android-tibetan.apk",
-          "size": 94672210,
-          "sha256": "cc9c45bd3b4734ca7487f8f9982eb329666fb2daf77b8c3798cd922d9b8bf0ac",
-          "mirrorUrl": "https://dl.msime.app/releases/msime/android-v0.10.0/msime-android-tibetan.apk"
+          "url": "https://github.com/metasequoiaime/msime/releases/download/android-v0.11.0/msime-android-tibetan.apk",
+          "size": 94819666,
+          "sha256": "e0801c5abe924d1e228cdd3d90a850995f0d0c84a096187427df13dc9d3442cb",
+          "mirrorUrl": "https://dl.msime.app/releases/msime/android-v0.11.0/msime-android-tibetan.apk"
         }
       ],
       "preview": null,
@@ -603,9 +603,9 @@
     ]
   },
   "downloadStats": {
-    "total": 127937,
+    "total": 127956,
     "platforms": {
-      "windows": 62987,
+      "windows": 63006,
       "windowsRust": 6340,
       "windows7": 1325,
       "macos": 10512,
@@ -20080,6 +20080,48 @@
       "download_count": 24
     },
     {
+      "repository": "metasequoiaime/msime",
+      "id": 931900186,
+      "name": "msime-android-wubi.apk",
+      "download_count": 0
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 931900188,
+      "name": "msime-android-japanese.apk",
+      "download_count": 0
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 931900191,
+      "name": "msime-android-pinyin.apk",
+      "download_count": 0
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 931900193,
+      "name": "msime-android-tibetan.apk",
+      "download_count": 0
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 931900195,
+      "name": "msime-android-vietnamese.apk",
+      "download_count": 0
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 931900545,
+      "name": "msime-android-zhuyin.apk",
+      "download_count": 0
+    },
+    {
+      "repository": "metasequoiaime/msime",
+      "id": 931900635,
+      "name": "msime-android.apk",
+      "download_count": 0
+    },
+    {
       "repository": "metasequoiaime/msime-linux",
       "id": 545412939,
       "name": "metasequoia-ime-linux-0.2.0-Linux.rpm",
@@ -21025,7 +21067,7 @@
       "repository": "metasequoiaime/msime-windows",
       "id": 927287987,
       "name": "MetasequoiaIME_Setup_v0.16.0.exe",
-      "download_count": 1034
+      "download_count": 1053
     },
     {
       "repository": "metasequoiaime/msime-windows",
@@ -21035,19 +21077,19 @@
     }
   ],
   "mirrorDownloadStats": {
-    "total": 52580,
+    "total": 52589,
     "platforms": {
-      "android": 8600,
+      "android": 8601,
       "harmony": 124,
       "linux": 3961,
       "macos": 1277,
-      "windows": 32778,
-      "windowsRust": 5840
+      "windows": 32783,
+      "windowsRust": 5843
     },
-    "generatedAt": "2026-12-24T02:33:53.865017Z"
+    "generatedAt": "2026-12-24T02:43:14.455308Z"
   },
   "pgyerDownloadStats": {
-    "generatedAt": "2026-12-24T02:33:53.271Z",
+    "generatedAt": "2026-12-24T02:43:13.881Z",
     "total": 9588,
     "builds": [
       {
@@ -21137,7 +21179,7 @@
     ]
   },
   "npmDownloadStats": {
-    "generatedAt": "2026-12-24T02:33:54.334Z",
+    "generatedAt": "2026-12-24T02:43:14.936Z",
     "downloads": 6515,
     "periodStart": "2025-12-24",
     "periodEnd": "2026-12-24"
