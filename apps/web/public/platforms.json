@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T02:54:22.642Z",
+  "generatedAt": "2026-12-24T02:57:35.399Z",
   "platforms": {
     "windows": {
       "repository": "metasequoiaime/MSIME-Windows",
@@ -603,14 +603,14 @@
     ]
   },
   "downloadStats": {
-    "total": 127991,
+    "total": 128000,
     "platforms": {
       "windows": 63017,
       "windowsRust": 6345,
       "windows7": 1325,
       "macos": 10517,
       "linux": 29197,
-      "android": 15692,
+      "android": 15701,
       "harmony": 1898
     }
   },
@@ -20089,7 +20089,7 @@
       "repository": "metasequoiaime/msime",
       "id": 931900188,
       "name": "msime-android-japanese.apk",
-      "download_count": 0
+      "download_count": 3
     },
     {
       "repository": "metasequoiaime/msime",
@@ -20101,13 +20101,13 @@
       "repository": "metasequoiaime/msime",
       "id": 931900193,
       "name": "msime-android-tibetan.apk",
-      "download_count": 0
+      "download_count": 3
     },
     {
       "repository": "metasequoiaime/msime",
       "id": 931900195,
       "name": "msime-android-vietnamese.apk",
-      "download_count": 0
+      "download_count": 3
     },
     {
       "repository": "metasequoiaime/msime",
@@ -21077,19 +21077,19 @@
     }
   ],
   "mirrorDownloadStats": {
-    "total": 52603,
+    "total": 52610,
     "platforms": {
-      "android": 8605,
+      "android": 8606,
       "harmony": 124,
       "linux": 3961,
       "macos": 1277,
-      "windows": 32790,
-      "windowsRust": 5846
+      "windows": 32792,
+      "windowsRust": 5850
     },
-    "generatedAt": "2026-12-24T02:54:21.764554Z"
+    "generatedAt": "2026-12-24T02:57:34.459186Z"
   },
   "pgyerDownloadStats": {
-    "generatedAt": "2026-12-24T02:54:21.607Z",
+    "generatedAt": "2026-12-24T02:57:33.939Z",
     "total": 9588,
     "builds": [
       {
@@ -21169,6 +21169,10 @@
         "downloads": 151
       },
       {
+        "id": "f4d77ae53001e4181c81eca6817721dbbee8818ca8017cb704de5bd391d7f644",
+        "downloads": 0
+      },
+      {
         "id": "f689bd135afe793094fe53100dede5b003b7b78ea18926b2e841ceef5c21271a",
         "downloads": 8
       },
@@ -21179,7 +21183,7 @@
     ]
   },
   "npmDownloadStats": {
-    "generatedAt": "2026-12-24T02:54:22.184Z",
+    "generatedAt": "2026-12-24T02:57:34.890Z",
     "downloads": 6515,
     "periodStart": "2025-12-24",
     "periodEnd": "2026-12-24"
