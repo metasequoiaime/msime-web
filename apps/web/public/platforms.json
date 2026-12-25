@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T00:11:23.342Z",
+  "generatedAt": "2026-12-25T00:12:49.773Z",
   "platforms": {
     "windows": {
       "repository": "metasequoiaime/MSIME-Windows",
@@ -21077,19 +21077,19 @@
     }
   ],
   "mirrorDownloadStats": {
-    "total": 53646,
+    "total": 53647,
     "platforms": {
       "android": 8888,
       "harmony": 124,
       "linux": 4050,
       "macos": 1277,
       "windows": 33227,
-      "windowsRust": 6080
+      "windowsRust": 6081
     },
-    "generatedAt": "2026-12-25T00:11:22.509394Z"
+    "generatedAt": "2026-12-25T00:12:49.01942Z"
   },
   "pgyerDownloadStats": {
-    "generatedAt": "2026-12-25T00:11:22.107Z",
+    "generatedAt": "2026-12-25T00:12:48.462Z",
     "total": 9649,
     "builds": [
       {
@@ -21183,7 +21183,7 @@
     ]
   },
   "npmDownloadStats": {
-    "generatedAt": "2026-12-25T00:11:22.935Z",
+    "generatedAt": "2026-12-25T00:12:49.409Z",
     "downloads": 6588,
     "periodStart": "2025-12-25",
     "periodEnd": "2026-12-25"
