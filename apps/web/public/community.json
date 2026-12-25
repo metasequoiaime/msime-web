@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T16:31:24.783Z",
-  "totalStars": 6561,
+  "generatedAt": "2026-12-25T21:36:16.213Z",
+  "totalStars": 6565,
   "repoCount": 14,
   "starHistory": [
     {
@@ -157,7 +157,7 @@
     },
     {
       "month": "2026-12",
-      "stars": 6561
+      "stars": 6565
     }
   ],
   "starSeries": [
@@ -318,7 +318,7 @@
         },
         {
           "date": "2026-12-25",
-          "stars": 3823
+          "stars": 3824
         }
       ]
     },
@@ -343,7 +343,7 @@
         },
         {
           "date": "2026-12-25",
-          "stars": 1705
+          "stars": 1707
         }
       ]
     },
@@ -821,22 +821,31 @@
           "stars": 2
         }
       ]
+    },
+    {
+      "repo": "msime-android",
+      "points": [
+        {
+          "date": "2026-12-25",
+          "stars": 1
+        }
+      ]
     }
   ],
-  "starDelta30d": 544,
+  "starDelta30d": 548,
   "contributors": [
     {
       "login": "houko",
       "avatarUrl": "https://avatars.githubusercontent.com/u/12625278?v=4",
       "url": "https://github.com/houko",
-      "contributions": 27581,
+      "contributions": 27584,
       "repos": 8
     },
     {
       "login": "fanlusky",
       "avatarUrl": "https://avatars.githubusercontent.com/u/69321395?v=4",
       "url": "https://github.com/fanlusky",
-      "contributions": 2241,
+      "contributions": 2251,
       "repos": 11
     },
     {
@@ -847,18 +856,18 @@
       "repos": 4
     },
     {
+      "login": "enshulv",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/64465529?v=4",
+      "url": "https://github.com/enshulv",
+      "contributions": 194,
+      "repos": 2
+    },
+    {
       "login": "Tokisaki-Galaxy",
       "avatarUrl": "https://avatars.githubusercontent.com/u/61621971?v=4",
       "url": "https://github.com/Tokisaki-Galaxy",
       "contributions": 150,
       "repos": 3
-    },
-    {
-      "login": "enshulv",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/64465529?v=4",
-      "url": "https://github.com/enshulv",
-      "contributions": 120,
-      "repos": 2
     },
     {
       "login": "nuthatadf",
