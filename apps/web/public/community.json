@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T01:45:39.074Z",
-  "totalStars": 6565,
+  "generatedAt": "2026-12-26T08:36:32.338Z",
+  "totalStars": 6571,
   "repoCount": 14,
   "starHistory": [
     {
@@ -149,15 +149,15 @@
     },
     {
       "month": "2026-10",
-      "stars": 5226
+      "stars": 5225
     },
     {
       "month": "2026-11",
-      "stars": 6123
+      "stars": 6122
     },
     {
       "month": "2026-12",
-      "stars": 6565
+      "stars": 6571
     }
   ],
   "starSeries": [
@@ -310,15 +310,15 @@
         },
         {
           "date": "2026-10-31",
-          "stars": 3202
+          "stars": 3201
         },
         {
           "date": "2026-11-30",
-          "stars": 3615
+          "stars": 3614
         },
         {
           "date": "2026-12-26",
-          "stars": 3824
+          "stars": 3826
         }
       ]
     },
@@ -343,7 +343,7 @@
         },
         {
           "date": "2026-12-26",
-          "stars": 1707
+          "stars": 1710
         }
       ]
     },
@@ -404,7 +404,7 @@
         },
         {
           "date": "2026-12-26",
-          "stars": 931
+          "stars": 932
         }
       ]
     },
@@ -832,13 +832,13 @@
       ]
     }
   ],
-  "starDelta30d": 517,
+  "starDelta30d": 524,
   "contributors": [
     {
       "login": "houko",
       "avatarUrl": "https://avatars.githubusercontent.com/u/12625278?v=4",
       "url": "https://github.com/houko",
-      "contributions": 27593,
+      "contributions": 27597,
       "repos": 8
     },
     {
@@ -859,7 +859,7 @@
       "login": "enshulv",
       "avatarUrl": "https://avatars.githubusercontent.com/u/64465529?v=4",
       "url": "https://github.com/enshulv",
-      "contributions": 213,
+      "contributions": 241,
       "repos": 2
     },
     {
