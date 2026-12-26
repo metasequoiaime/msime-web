@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T08:36:32.338Z",
-  "totalStars": 6571,
+  "generatedAt": "2026-12-26T15:16:32.811Z",
+  "totalStars": 6579,
   "repoCount": 14,
   "starHistory": [
     {
@@ -153,11 +153,11 @@
     },
     {
       "month": "2026-11",
-      "stars": 6122
+      "stars": 6121
     },
     {
       "month": "2026-12",
-      "stars": 6571
+      "stars": 6579
     }
   ],
   "starSeries": [
@@ -314,11 +314,11 @@
         },
         {
           "date": "2026-11-30",
-          "stars": 3614
+          "stars": 3613
         },
         {
           "date": "2026-12-26",
-          "stars": 3826
+          "stars": 3829
         }
       ]
     },
@@ -343,7 +343,7 @@
         },
         {
           "date": "2026-12-26",
-          "stars": 1710
+          "stars": 1714
         }
       ]
     },
@@ -827,26 +827,33 @@
       "points": [
         {
           "date": "2026-12-26",
-          "stars": 1
+          "stars": 2
         }
       ]
     }
   ],
-  "starDelta30d": 524,
+  "starDelta30d": 533,
   "contributors": [
     {
       "login": "houko",
       "avatarUrl": "https://avatars.githubusercontent.com/u/12625278?v=4",
       "url": "https://github.com/houko",
-      "contributions": 27597,
+      "contributions": 27600,
       "repos": 8
     },
     {
       "login": "fanlusky",
       "avatarUrl": "https://avatars.githubusercontent.com/u/69321395?v=4",
       "url": "https://github.com/fanlusky",
-      "contributions": 2251,
+      "contributions": 2253,
       "repos": 11
+    },
+    {
+      "login": "enshulv",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/64465529?v=4",
+      "url": "https://github.com/enshulv",
+      "contributions": 261,
+      "repos": 2
     },
     {
       "login": "jsfaint",
@@ -854,13 +861,6 @@
       "url": "https://github.com/jsfaint",
       "contributions": 250,
       "repos": 4
-    },
-    {
-      "login": "enshulv",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/64465529?v=4",
-      "url": "https://github.com/enshulv",
-      "contributions": 241,
-      "repos": 2
     },
     {
       "login": "Tokisaki-Galaxy",
