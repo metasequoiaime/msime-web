@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T03:04:26.945Z",
-  "totalStars": 6648,
+  "generatedAt": "2026-12-31T10:44:16.978Z",
+  "totalStars": 6662,
   "repoCount": 14,
   "starHistory": [
     {
@@ -157,7 +157,7 @@
     },
     {
       "month": "2026-12",
-      "stars": 6648
+      "stars": 6662
     }
   ],
   "starSeries": [
@@ -318,7 +318,7 @@
         },
         {
           "date": "2026-12-31",
-          "stars": 3865
+          "stars": 3870
         }
       ]
     },
@@ -343,7 +343,7 @@
         },
         {
           "date": "2026-12-31",
-          "stars": 1745
+          "stars": 1751
         }
       ]
     },
@@ -404,7 +404,7 @@
         },
         {
           "date": "2026-12-31",
-          "stars": 932
+          "stars": 933
         }
       ]
     },
@@ -630,7 +630,7 @@
         },
         {
           "date": "2026-12-31",
-          "stars": 19
+          "stars": 20
         }
       ]
     },
@@ -806,6 +806,15 @@
       ]
     },
     {
+      "repo": "msime-android",
+      "points": [
+        {
+          "date": "2026-12-31",
+          "stars": 3
+        }
+      ]
+    },
+    {
       "repo": "metasequoia-skin",
       "points": [
         {
@@ -821,24 +830,15 @@
           "stars": 2
         }
       ]
-    },
-    {
-      "repo": "msime-android",
-      "points": [
-        {
-          "date": "2026-12-31",
-          "stars": 2
-        }
-      ]
     }
   ],
-  "starDelta30d": 511,
+  "starDelta30d": 525,
   "contributors": [
     {
       "login": "houko",
       "avatarUrl": "https://avatars.githubusercontent.com/u/12625278?v=4",
       "url": "https://github.com/houko",
-      "contributions": 27646,
+      "contributions": 27649,
       "repos": 8
     },
     {
