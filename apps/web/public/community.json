@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-02T02:55:26.921Z",
-  "totalStars": 6683,
+  "generatedAt": "2027-01-02T10:15:07.691Z",
+  "totalStars": 6692,
   "repoCount": 14,
   "starHistory": [
     {
@@ -145,23 +145,23 @@
     },
     {
       "month": "2026-09",
-      "stars": 1683
+      "stars": 1682
     },
     {
       "month": "2026-10",
-      "stars": 5210
+      "stars": 5209
     },
     {
       "month": "2026-11",
-      "stars": 6102
+      "stars": 6100
     },
     {
       "month": "2026-12",
-      "stars": 6667
+      "stars": 6665
     },
     {
       "month": "2027-01",
-      "stars": 6683
+      "stars": 6692
     }
   ],
   "starSeries": [
@@ -310,23 +310,23 @@
         },
         {
           "date": "2026-09-30",
-          "stars": 1516
+          "stars": 1515
         },
         {
           "date": "2026-10-31",
-          "stars": 3193
+          "stars": 3192
         },
         {
           "date": "2026-11-30",
-          "stars": 3602
+          "stars": 3600
         },
         {
           "date": "2026-12-31",
-          "stars": 3871
+          "stars": 3869
         },
         {
           "date": "2027-01-02",
-          "stars": 3876
+          "stars": 3877
         }
       ]
     },
@@ -355,7 +355,7 @@
         },
         {
           "date": "2027-01-02",
-          "stars": 1764
+          "stars": 1768
         }
       ]
     },
@@ -420,7 +420,7 @@
         },
         {
           "date": "2027-01-02",
-          "stars": 934
+          "stars": 935
         }
       ]
     },
@@ -659,6 +659,19 @@
       ]
     },
     {
+      "repo": "msime-android",
+      "points": [
+        {
+          "date": "2026-12-31",
+          "stars": 3
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 7
+        }
+      ]
+    },
+    {
       "repo": "msime-cloud",
       "points": [
         {
@@ -842,19 +855,6 @@
       ]
     },
     {
-      "repo": "msime-android",
-      "points": [
-        {
-          "date": "2026-12-31",
-          "stars": 3
-        },
-        {
-          "date": "2027-01-02",
-          "stars": 4
-        }
-      ]
-    },
-    {
       "repo": "metasequoia-skin",
       "points": [
         {
@@ -876,20 +876,20 @@
       ]
     }
   ],
-  "starDelta30d": 495,
+  "starDelta30d": 506,
   "contributors": [
     {
       "login": "houko",
       "avatarUrl": "https://avatars.githubusercontent.com/u/12625278?v=4",
       "url": "https://github.com/houko",
-      "contributions": 27667,
+      "contributions": 27670,
       "repos": 8
     },
     {
       "login": "fanlusky",
       "avatarUrl": "https://avatars.githubusercontent.com/u/69321395?v=4",
       "url": "https://github.com/fanlusky",
-      "contributions": 2445,
+      "contributions": 2480,
       "repos": 11
     },
     {
